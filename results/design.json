@@ -1,0 +1,600 @@
+{
+ "classes": [
+  "no_fault",
+  "encoder_offset_joint_1",
+  "encoder_offset_joint_2",
+  "encoder_offset_joint_3",
+  "encoder_offset_joint_4",
+  "encoder_offset_joint_5",
+  "encoder_offset_joint_6",
+  "thermal_expansion",
+  "link_length",
+  "tool_offset",
+  "tool_tilt",
+  "stale_calibration",
+  "imager_shift_one",
+  "imager_shift_both",
+  "imager_tilt_one",
+  "imager_tilt_both",
+  "registration_noise",
+  "registration_bias"
+ ],
+ "design": {
+  "far_nodes": [
+   0,
+   20,
+   40,
+   60,
+   79,
+   99,
+   119,
+   139
+  ],
+  "far_offset_mm": 200.0,
+  "alignment": true
+ },
+ "physics": {
+  "node survey": {
+   "exact": {
+    "share": 0.8826666666666667,
+    "count": 7944,
+    "total": 9000,
+    "interval": [
+     0.8758541297946014,
+     0.8891526766337936
+    ]
+   },
+   "group": {
+    "share": 0.9647777777777777,
+    "count": 8683,
+    "total": 9000,
+    "interval": [
+     0.9607666791816283,
+     0.9683922846075634
+    ]
+   },
+   "top_two": {
+    "share": 0.9883333333333333,
+    "count": 8895,
+    "total": 9000,
+    "interval": [
+     0.9858972351193813,
+     0.9903527399830565
+    ]
+   },
+   "calibration_error": 0.026222103246744226,
+   "recall": {
+    "no_fault": 0.956,
+    "encoder_offset_joint_1": 1.0,
+    "encoder_offset_joint_2": 1.0,
+    "encoder_offset_joint_3": 1.0,
+    "encoder_offset_joint_4": 1.0,
+    "encoder_offset_joint_5": 1.0,
+    "encoder_offset_joint_6": 1.0,
+    "thermal_expansion": 1.0,
+    "link_length": 1.0,
+    "tool_offset": 0.324,
+    "tool_tilt": 0.844,
+    "stale_calibration": 1.0,
+    "imager_shift_one": 0.818,
+    "imager_shift_both": 0.56,
+    "imager_tilt_one": 0.814,
+    "imager_tilt_both": 0.936,
+    "registration_noise": 1.0,
+    "registration_bias": 0.636
+   },
+   "precision": {
+    "no_fault": 0.8917910447761194,
+    "encoder_offset_joint_1": 1.0,
+    "encoder_offset_joint_2": 1.0,
+    "encoder_offset_joint_3": 1.0,
+    "encoder_offset_joint_4": 1.0,
+    "encoder_offset_joint_5": 1.0,
+    "encoder_offset_joint_6": 1.0,
+    "thermal_expansion": 1.0,
+    "link_length": 1.0,
+    "tool_offset": 0.7788461538461539,
+    "tool_tilt": 0.5530799475753604,
+    "stale_calibration": 1.0,
+    "imager_shift_one": 0.768796992481203,
+    "imager_shift_both": 0.6194690265486725,
+    "imager_tilt_one": 0.8374485596707819,
+    "imager_tilt_both": 0.9811320754716981,
+    "registration_noise": 1.0,
+    "registration_bias": 0.5824175824175825
+   }
+  },
+  "with the far readings": {
+   "exact": {
+    "share": 0.9222222222222223,
+    "count": 8300,
+    "total": 9000,
+    "interval": [
+     0.9165071814435872,
+     0.9275769836051646
+    ]
+   },
+   "group": {
+    "share": 0.965,
+    "count": 8685,
+    "total": 9000,
+    "interval": [
+     0.9610003792995443,
+     0.9686028393133572
+    ]
+   },
+   "top_two": {
+    "share": 0.9897777777777778,
+    "count": 8908,
+    "total": 9000,
+    "interval": [
+     0.9874806682019349,
+     0.9916569632546172
+    ]
+   },
+   "calibration_error": 0.025078148150990583,
+   "recall": {
+    "no_fault": 0.952,
+    "encoder_offset_joint_1": 1.0,
+    "encoder_offset_joint_2": 1.0,
+    "encoder_offset_joint_3": 1.0,
+    "encoder_offset_joint_4": 1.0,
+    "encoder_offset_joint_5": 1.0,
+    "encoder_offset_joint_6": 1.0,
+    "thermal_expansion": 1.0,
+    "link_length": 1.0,
+    "tool_offset": 0.952,
+    "tool_tilt": 0.934,
+    "stale_calibration": 1.0,
+    "imager_shift_one": 0.822,
+    "imager_shift_both": 0.56,
+    "imager_tilt_one": 0.816,
+    "imager_tilt_both": 0.934,
+    "registration_noise": 1.0,
+    "registration_bias": 0.63
+   },
+   "precision": {
+    "no_fault": 0.896421845574388,
+    "encoder_offset_joint_1": 1.0,
+    "encoder_offset_joint_2": 1.0,
+    "encoder_offset_joint_3": 1.0,
+    "encoder_offset_joint_4": 1.0,
+    "encoder_offset_joint_5": 1.0,
+    "encoder_offset_joint_6": 1.0,
+    "thermal_expansion": 1.0,
+    "link_length": 1.0,
+    "tool_offset": 0.9794238683127572,
+    "tool_tilt": 0.9569672131147541,
+    "stale_calibration": 1.0,
+    "imager_shift_one": 0.7711069418386491,
+    "imager_shift_both": 0.6153846153846154,
+    "imager_tilt_one": 0.837782340862423,
+    "imager_tilt_both": 0.9810924369747899,
+    "registration_noise": 1.0,
+    "registration_bias": 0.5790441176470589
+   }
+  },
+  "with the imager alignment": {
+   "exact": {
+    "share": 0.9258888888888889,
+    "count": 8333,
+    "total": 9000,
+    "interval": [
+     0.920293412054716,
+     0.9311209575852485
+    ]
+   },
+   "group": {
+    "share": 0.967,
+    "count": 8703,
+    "total": 9000,
+    "interval": [
+     0.9631055673165279,
+     0.9704959447097625
+    ]
+   },
+   "top_two": {
+    "share": 0.993,
+    "count": 8937,
+    "total": 9000,
+    "interval": [
+     0.9910547676837413,
+     0.9945245587166038
+    ]
+   },
+   "calibration_error": 0.006076408354939941,
+   "recall": {
+    "no_fault": 0.954,
+    "encoder_offset_joint_1": 1.0,
+    "encoder_offset_joint_2": 1.0,
+    "encoder_offset_joint_3": 1.0,
+    "encoder_offset_joint_4": 1.0,
+    "encoder_offset_joint_5": 1.0,
+    "encoder_offset_joint_6": 1.0,
+    "thermal_expansion": 1.0,
+    "link_length": 1.0,
+    "tool_offset": 0.324,
+    "tool_tilt": 0.844,
+    "stale_calibration": 1.0,
+    "imager_shift_one": 0.83,
+    "imager_shift_both": 0.952,
+    "imager_tilt_one": 0.816,
+    "imager_tilt_both": 0.946,
+    "registration_noise": 1.0,
+    "registration_bias": 1.0
+   },
+   "precision": {
+    "no_fault": 0.8966165413533834,
+    "encoder_offset_joint_1": 1.0,
+    "encoder_offset_joint_2": 1.0,
+    "encoder_offset_joint_3": 1.0,
+    "encoder_offset_joint_4": 1.0,
+    "encoder_offset_joint_5": 1.0,
+    "encoder_offset_joint_6": 1.0,
+    "thermal_expansion": 1.0,
+    "link_length": 1.0,
+    "tool_offset": 0.7788461538461539,
+    "tool_tilt": 0.5530799475753604,
+    "stale_calibration": 1.0,
+    "imager_shift_one": 0.7815442561205274,
+    "imager_shift_both": 0.9596774193548387,
+    "imager_tilt_one": 0.8412371134020619,
+    "imager_tilt_both": 0.9752577319587629,
+    "registration_noise": 1.0,
+    "registration_bias": 1.0
+   }
+  },
+  "extended survey": {
+   "exact": {
+    "share": 0.9654444444444444,
+    "count": 8689,
+    "total": 9000,
+    "interval": [
+     0.9614679026057003,
+     0.9690238256546211
+    ]
+   },
+   "group": {
+    "share": 0.9667777777777777,
+    "count": 8701,
+    "total": 9000,
+    "interval": [
+     0.9628714850181683,
+     0.9702857721844123
+    ]
+   },
+   "top_two": {
+    "share": 0.9947777777777778,
+    "count": 8953,
+    "total": 9000,
+    "interval": [
+     0.993063030437287,
+     0.996070334552737
+    ]
+   },
+   "calibration_error": 0.00584689929415968,
+   "recall": {
+    "no_fault": 0.948,
+    "encoder_offset_joint_1": 1.0,
+    "encoder_offset_joint_2": 1.0,
+    "encoder_offset_joint_3": 1.0,
+    "encoder_offset_joint_4": 1.0,
+    "encoder_offset_joint_5": 1.0,
+    "encoder_offset_joint_6": 1.0,
+    "thermal_expansion": 1.0,
+    "link_length": 1.0,
+    "tool_offset": 0.954,
+    "tool_tilt": 0.936,
+    "stale_calibration": 1.0,
+    "imager_shift_one": 0.83,
+    "imager_shift_both": 0.952,
+    "imager_tilt_one": 0.814,
+    "imager_tilt_both": 0.944,
+    "registration_noise": 1.0,
+    "registration_bias": 1.0
+   },
+   "precision": {
+    "no_fault": 0.9011406844106464,
+    "encoder_offset_joint_1": 1.0,
+    "encoder_offset_joint_2": 1.0,
+    "encoder_offset_joint_3": 1.0,
+    "encoder_offset_joint_4": 1.0,
+    "encoder_offset_joint_5": 1.0,
+    "encoder_offset_joint_6": 1.0,
+    "thermal_expansion": 1.0,
+    "link_length": 1.0,
+    "tool_offset": 0.9774590163934426,
+    "tool_tilt": 0.9570552147239264,
+    "stale_calibration": 1.0,
+    "imager_shift_one": 0.7786116322701688,
+    "imager_shift_both": 0.9596774193548387,
+    "imager_tilt_one": 0.8409090909090909,
+    "imager_tilt_both": 0.9752066115702479,
+    "registration_noise": 1.0,
+    "registration_bias": 1.0
+   }
+  }
+ },
+ "trees": {
+  "node survey": {
+   "exact": {
+    "share": 0.8271111111111111,
+    "count": 7444,
+    "total": 9000,
+    "interval": [
+     0.819159429396408,
+     0.8347836711045198
+    ]
+   },
+   "group": {
+    "share": 0.9107777777777778,
+    "count": 8197,
+    "total": 9000,
+    "interval": [
+     0.9047117897880542,
+     0.9164932518396393
+    ]
+   },
+   "top_two": {
+    "share": 0.9624444444444444,
+    "count": 8662,
+    "total": 9000,
+    "interval": [
+     0.9583152070611349,
+     0.9661790810791031
+    ]
+   },
+   "calibration_error": 0.04888245501229196,
+   "recall": {
+    "no_fault": 0.936,
+    "encoder_offset_joint_1": 0.998,
+    "encoder_offset_joint_2": 0.992,
+    "encoder_offset_joint_3": 0.996,
+    "encoder_offset_joint_4": 0.994,
+    "encoder_offset_joint_5": 0.998,
+    "encoder_offset_joint_6": 0.998,
+    "thermal_expansion": 0.952,
+    "link_length": 0.982,
+    "tool_offset": 0.498,
+    "tool_tilt": 0.568,
+    "stale_calibration": 0.984,
+    "imager_shift_one": 0.496,
+    "imager_shift_both": 0.54,
+    "imager_tilt_one": 0.474,
+    "imager_tilt_both": 0.836,
+    "registration_noise": 0.996,
+    "registration_bias": 0.65
+   },
+   "precision": {
+    "no_fault": 0.7865546218487395,
+    "encoder_offset_joint_1": 1.0,
+    "encoder_offset_joint_2": 0.9979879275653923,
+    "encoder_offset_joint_3": 0.9979959919839679,
+    "encoder_offset_joint_4": 0.9959919839679359,
+    "encoder_offset_joint_5": 0.998,
+    "encoder_offset_joint_6": 1.0,
+    "thermal_expansion": 0.9855072463768116,
+    "link_length": 0.9979674796747967,
+    "tool_offset": 0.5790697674418605,
+    "tool_tilt": 0.5230202578268877,
+    "stale_calibration": 1.0,
+    "imager_shift_one": 0.5,
+    "imager_shift_both": 0.5660377358490566,
+    "imager_tilt_one": 0.5498839907192575,
+    "imager_tilt_both": 0.9288888888888889,
+    "registration_noise": 1.0,
+    "registration_bias": 0.5241935483870968
+   }
+  },
+  "with the far readings": {
+   "exact": {
+    "share": 0.8586666666666667,
+    "count": 7728,
+    "total": 9000,
+    "interval": [
+     0.8513163866161376,
+     0.8657108988515915
+    ]
+   },
+   "group": {
+    "share": 0.9125555555555556,
+    "count": 8213,
+    "total": 9000,
+    "interval": [
+     0.9065420325783702,
+     0.9182170476390024
+    ]
+   },
+   "top_two": {
+    "share": 0.9645555555555556,
+    "count": 8681,
+    "total": 9000,
+    "interval": [
+     0.9605330195901541,
+     0.9681816893753278
+    ]
+   },
+   "calibration_error": 0.04406786317769571,
+   "recall": {
+    "no_fault": 0.948,
+    "encoder_offset_joint_1": 1.0,
+    "encoder_offset_joint_2": 0.988,
+    "encoder_offset_joint_3": 0.996,
+    "encoder_offset_joint_4": 0.99,
+    "encoder_offset_joint_5": 0.998,
+    "encoder_offset_joint_6": 0.996,
+    "thermal_expansion": 0.95,
+    "link_length": 0.988,
+    "tool_offset": 0.78,
+    "tool_tilt": 0.826,
+    "stale_calibration": 0.986,
+    "imager_shift_one": 0.484,
+    "imager_shift_both": 0.536,
+    "imager_tilt_one": 0.488,
+    "imager_tilt_both": 0.836,
+    "registration_noise": 0.99,
+    "registration_bias": 0.676
+   },
+   "precision": {
+    "no_fault": 0.7939698492462312,
+    "encoder_offset_joint_1": 1.0,
+    "encoder_offset_joint_2": 0.997979797979798,
+    "encoder_offset_joint_3": 0.9979959919839679,
+    "encoder_offset_joint_4": 0.9959758551307847,
+    "encoder_offset_joint_5": 0.998,
+    "encoder_offset_joint_6": 0.9979959919839679,
+    "thermal_expansion": 0.9916492693110647,
+    "link_length": 0.9959677419354839,
+    "tool_offset": 0.874439461883408,
+    "tool_tilt": 0.7942307692307692,
+    "stale_calibration": 0.9979757085020243,
+    "imager_shift_one": 0.5010351966873706,
+    "imager_shift_both": 0.5690021231422505,
+    "imager_tilt_one": 0.5674418604651162,
+    "imager_tilt_both": 0.9330357142857143,
+    "registration_noise": 1.0,
+    "registration_bias": 0.5192012288786483
+   }
+  },
+  "with the imager alignment": {
+   "exact": {
+    "share": 0.8787777777777778,
+    "count": 7909,
+    "total": 9000,
+    "interval": [
+     0.871872608242399,
+     0.8853597387710733
+    ]
+   },
+   "group": {
+    "share": 0.922,
+    "count": 8298,
+    "total": 9000,
+    "interval": [
+     0.9162778312557451,
+     0.9273620789692969
+    ]
+   },
+   "top_two": {
+    "share": 0.9816666666666667,
+    "count": 8835,
+    "total": 9000,
+    "interval": [
+     0.9786825530464353,
+     0.9842397773447066
+    ]
+   },
+   "calibration_error": 0.03830812508785568,
+   "recall": {
+    "no_fault": 0.93,
+    "encoder_offset_joint_1": 1.0,
+    "encoder_offset_joint_2": 0.988,
+    "encoder_offset_joint_3": 0.996,
+    "encoder_offset_joint_4": 0.99,
+    "encoder_offset_joint_5": 0.998,
+    "encoder_offset_joint_6": 0.998,
+    "thermal_expansion": 0.958,
+    "link_length": 0.992,
+    "tool_offset": 0.516,
+    "tool_tilt": 0.588,
+    "stale_calibration": 0.98,
+    "imager_shift_one": 0.578,
+    "imager_shift_both": 0.946,
+    "imager_tilt_one": 0.524,
+    "imager_tilt_both": 0.884,
+    "registration_noise": 0.99,
+    "registration_bias": 0.962
+   },
+   "precision": {
+    "no_fault": 0.8031088082901554,
+    "encoder_offset_joint_1": 1.0,
+    "encoder_offset_joint_2": 0.997979797979798,
+    "encoder_offset_joint_3": 0.9979959919839679,
+    "encoder_offset_joint_4": 0.9939759036144579,
+    "encoder_offset_joint_5": 0.998,
+    "encoder_offset_joint_6": 0.998,
+    "thermal_expansion": 0.9937759336099585,
+    "link_length": 0.9979879275653923,
+    "tool_offset": 0.591743119266055,
+    "tool_tilt": 0.5335753176043557,
+    "stale_calibration": 1.0,
+    "imager_shift_one": 0.53125,
+    "imager_shift_both": 0.8857677902621723,
+    "imager_tilt_one": 0.5658747300215983,
+    "imager_tilt_both": 0.973568281938326,
+    "registration_noise": 1.0,
+    "registration_bias": 0.9958592132505176
+   }
+  },
+  "extended survey": {
+   "exact": {
+    "share": 0.9087777777777778,
+    "count": 8179,
+    "total": 9000,
+    "interval": [
+     0.9026536064709947,
+     0.9145531417433099
+    ]
+   },
+   "group": {
+    "share": 0.9241111111111111,
+    "count": 8317,
+    "total": 9000,
+    "interval": [
+     0.9184571982323557,
+     0.92940313281793
+    ]
+   },
+   "top_two": {
+    "share": 0.9811111111111112,
+    "count": 8830,
+    "total": 9000,
+    "interval": [
+     0.9780864865612335,
+     0.9837252067706337
+    ]
+   },
+   "calibration_error": 0.0268434824018092,
+   "recall": {
+    "no_fault": 0.944,
+    "encoder_offset_joint_1": 0.998,
+    "encoder_offset_joint_2": 0.988,
+    "encoder_offset_joint_3": 0.996,
+    "encoder_offset_joint_4": 0.992,
+    "encoder_offset_joint_5": 0.998,
+    "encoder_offset_joint_6": 0.996,
+    "thermal_expansion": 0.954,
+    "link_length": 0.992,
+    "tool_offset": 0.796,
+    "tool_tilt": 0.816,
+    "stale_calibration": 0.98,
+    "imager_shift_one": 0.57,
+    "imager_shift_both": 0.946,
+    "imager_tilt_one": 0.55,
+    "imager_tilt_both": 0.882,
+    "registration_noise": 0.994,
+    "registration_bias": 0.966
+   },
+   "precision": {
+    "no_fault": 0.7946127946127947,
+    "encoder_offset_joint_1": 1.0,
+    "encoder_offset_joint_2": 1.0,
+    "encoder_offset_joint_3": 0.9979959919839679,
+    "encoder_offset_joint_4": 0.9939879759519038,
+    "encoder_offset_joint_5": 0.998,
+    "encoder_offset_joint_6": 1.0,
+    "thermal_expansion": 0.9916839916839917,
+    "link_length": 0.9979879275653923,
+    "tool_offset": 0.8614718614718615,
+    "tool_tilt": 0.8031496062992126,
+    "stale_calibration": 1.0,
+    "imager_shift_one": 0.5347091932457786,
+    "imager_shift_both": 0.879182156133829,
+    "imager_tilt_one": 0.5789473684210527,
+    "imager_tilt_both": 0.9778270509977827,
+    "registration_noise": 1.0,
+    "registration_bias": 0.9958762886597938
+   }
+  }
+ }
+}

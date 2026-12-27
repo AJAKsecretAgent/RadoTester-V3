@@ -1,0 +1,193 @@
+# Settings of the studies of src/radotester/studies: the readings of every QA
+# test on simulated machines, and what is derived from them.
+# Lengths in mm, the dose criterion and passing rates in per cent, intervals
+# in days. Every value is this project's choice unless a comment names a
+# source.
+
+# The two errors of a real end-to-end test that the delivery chain of the
+# simulator does not hold.
+#
+# How they were set. Unlike the error budget of errors.yaml, these two ARE
+# fitted to a published end-to-end result, and only their sum in quadrature is
+# fixed by that fit. With the budget of errors.yaml alone the simulated
+# end-to-end offset is 0.19 +/- 0.09 mm (mean and standard deviation over
+# 1000 machines, root seed 0). A normal error of 0.22 mm per axis added to it
+# gives 0.40 +/- 0.17 mm (95th percentile 0.70 mm; 0.26 % of sound machines
+# above 0.95 mm), against 0.40 +/- 0.18 mm (skull tracking), 0.40 +/- 0.19 mm
+# (fiducial tracking) and 0.55 +/- 0.20 mm (spine tracking) measured in more
+# than 200 film tests over 11 years:
+#   Pantelis E, Moutsatsos A, Antypas C, et al. (2018), "On the total system
+#   error of a robotic radiosurgery system: phantom measurements, clinical
+#   evaluation and long-term analysis", Phys Med Biol 63(16):165015,
+#   doi:10.1088/1361-6560/aad516 (abstract read only).
+# That such a term exists is supported by measurements that split the total
+# error into beam delivery and target localisation (0.3 +/- 0.1 mm against
+# 0.7 +/- 0.3 mm in: Yu C, Main W, Taylor D, et al. (2004), Neurosurgery
+# 55(5):1138-1149, doi:10.1227/01.neu.0000141080.54647.11; abstract only).
+# TODO(verify): both figures were read from abstracts.
+measurement_chain:
+  # Planning error: a constant offset, per axis, of the target as the plan
+  # knows it from where it is (imaging of the phantom for planning, slice
+  # thickness, contouring of the fiducials and of the target). It displaces
+  # the delivered dose, so it is a real delivery error; the daily check does
+  # not see it because it is read from baseline.
+  # Chosen so that, in quadrature with the film reading error below, the sum
+  # is the 0.22 mm of the fit above. The split between the two is this
+  # project's choice.
+  planning_sigma_mm: 0.196
+  # Film reading error: per axis, on the end-to-end offset as read from the
+  # films (placing the films in the phantom, marking, scanning, registering
+  # and finding the centre of the dose). It displaces no dose. A published
+  # scatter of the centre finding alone is 0.04 to 0.06 mm (Winey B, Sharp G,
+  # Bussiere M (2011), Med Phys 38(11):5851-5857, doi:10.1118/1.3643033;
+  # abstract only); the value here is larger to cover the other steps.
+  # TODO(verify): no source gives this value.
+  film_sigma_mm: 0.10
+
+# The extended survey of the diagnosis study. The node survey alone cannot
+# tell a tool offset from a tool tilt, nor a shift of both imagers from a
+# registration bias: each pair leaves the same mark on it (see
+# results/identifiability.json). Two additional readings break the ties.
+# Both are design choices of this project, not published procedures.
+survey_design:
+  # Number of nodes, spread evenly over the plan, whose radiation axis is
+  # read a second time, without image guidance, beyond the target centre.
+  far_node_count: 8
+  # Distance of that second reading from the target centre along the planned
+  # axis. A tilt of the axis about the source moves the reading in proportion
+  # to its distance from the source; an offset moves it the same everywhere.
+  # TODO(verify): whether a detector 1000 mm from the source is practical in
+  # a treatment room is for a physicist to say.
+  far_offset_mm: 200.0
+
+
+# Gamma comparisons read on the films of every delivery, beside the criterion
+# of qa_tolerances.yaml; the low-dose threshold and the search step are those
+# of that file. Listed as dose criterion in per cent, then distance in mm.
+#   2 / 2: the robotic radiosurgery reports (qa_tolerances.yaml).
+#   3 / 1: suggested for stereotactic delivery by the AAPM-RSS Medical
+#          Physics Practice Guideline 9.b, J Appl Clin Med Phys
+#          2025;26(4):e14624, doi:10.1002/acm2.14624.
+#   2 / 1 and 1 / 1: tighter criteria, for comparison.
+gamma_criteria:
+  - [2.0, 2.0]
+  - [3.0, 1.0]
+  - [2.0, 1.0]
+  - [1.0, 1.0]
+
+run:
+  # Steps of the range of each fault, as in coverage.yaml.
+  magnitude_steps: 10
+  # Trials of the single-fault study: every test is read in every trial.
+  single_trial_count: 300
+  # Trials of the compound-fault study.
+  compound_trial_count: 200
+  # Seed of every random draw; the machines and their noise are those of the
+  # coverage analysis of coverage.yaml for the same seed.
+  root_seed: 0
+  # Neither changes a result.
+  worker_count: 14
+  chunk_size: 2
+
+# Sets of limits against which the readings are judged. A length fails at or
+# above its limit; the delivery QA fails when the gamma passing rate, for the
+# criterion named (dose in per cent, distance in mm; one of gamma_criteria
+# above), does not exceed gamma_pass_percent. A path limit of null is not
+# applied. Intervals are those of qa_tolerances.yaml in every set.
+limit_sets:
+  # The limits of qa_tolerances.yaml, where each is sourced: the 2025 task
+  # group report, with this project's stricter pass rule of the path
+  # verification (each node AND the RMS).
+  - name: TG-135.B
+    ball_target_mm: 0.95
+    end_to_end_mm: 0.95
+    laser_mm: 1.0
+    alignment_px: 2.0
+    path_node_mm: 0.5
+    path_rms_mm: 0.5
+    path_mean_mm: null
+    gamma: [2.0, 2.0]
+    gamma_pass_percent: 90.0
+  # The same with the acceptable tier of the path verification as the 2025
+  # report words it: the RMS alone (qa_tolerances.yaml).
+  - name: TG-135.B, path by RMS alone
+    ball_target_mm: 0.95
+    end_to_end_mm: 0.95
+    laser_mm: 1.0
+    alignment_px: 2.0
+    path_node_mm: null
+    path_rms_mm: 0.5
+    path_mean_mm: null
+    gamma: [2.0, 2.0]
+    gamma_pass_percent: 90.0
+  # Limits of 1.0 mm for the daily check and the end-to-end test, 0.5 mm at
+  # most per node and 0.3 mm on average for the path, and 3 % / 1 mm for the
+  # dose comparison, as the practice guidelines 9.a and 9.b give them
+  # (J Appl Clin Med Phys 2017;18(5):10-21, doi:10.1002/acm2.12146, and
+  # 2025;26(4):e14624, doi:10.1002/acm2.14624). The guidelines state no
+  # passing rate for the 3 % / 1 mm comparison; 90 % is kept.
+  # TODO(verify): these values were taken from notes on the two guidelines,
+  # not from the documents; the laser and alignment limits are left as in
+  # the 2025 report because the guidelines define those checks differently.
+  - name: MPPG 9.b
+    ball_target_mm: 1.0
+    end_to_end_mm: 1.0
+    laser_mm: 1.0
+    alignment_px: 2.0
+    path_node_mm: 0.5
+    path_rms_mm: null
+    path_mean_mm: 0.3
+    gamma: [3.0, 1.0]
+    gamma_pass_percent: 90.0
+  # A tolerance level of 0.75 mm for the daily check and the end-to-end
+  # test, as the Canadian guideline gives it beside an action level of 1 mm
+  # (Vandervoort E, Patrocinio H, Chow T, Soisson E, Nadeau DB (2018), J Appl
+  # Clin Med Phys 19(2):29-34, doi:10.1002/acm2.12263).
+  # TODO(verify): taken from notes on the guideline; the DOI was not checked.
+  - name: CPQR tolerance level
+    ball_target_mm: 0.75
+    end_to_end_mm: 0.75
+    laser_mm: 1.0
+    alignment_px: 2.0
+    path_node_mm: 0.5
+    path_rms_mm: 0.5
+    path_mean_mm: null
+    gamma: [2.0, 2.0]
+    gamma_pass_percent: 90.0
+  # The 2025 report with a 1 mm distance criterion in the delivery QA.
+  - name: TG-135.B, gamma 2 % / 1 mm
+    ball_target_mm: 0.95
+    end_to_end_mm: 0.95
+    laser_mm: 1.0
+    alignment_px: 2.0
+    path_node_mm: 0.5
+    path_rms_mm: 0.5
+    path_mean_mm: null
+    gamma: [2.0, 1.0]
+    gamma_pass_percent: 90.0
+  # Tighter action levels, to show what the readings hold below the
+  # tolerances. The daily check acts at about half its tolerance; the laser
+  # and the path verification use the preferred tiers of the 2025 report
+  # (laser < 0.5 mm, path RMS < 0.3 mm) with a per-node limit of 0.4 mm. The
+  # 0.5 mm of the daily check and the 0.4 mm per node are this project's
+  # choices, set as round numbers before their false-fail rates were read.
+  - name: Action levels
+    ball_target_mm: 0.5
+    end_to_end_mm: 0.95
+    laser_mm: 0.5
+    alignment_px: 2.0
+    path_node_mm: 0.4
+    path_rms_mm: 0.3
+    path_mean_mm: null
+    gamma: [2.0, 2.0]
+    gamma_pass_percent: 90.0
+
+analysis:
+  # A test, or the suite, detects a fault at a size when it fails in at least
+  # this fraction of the trials, as in coverage.yaml.
+  detection_level: 0.95
+  confidence_level: 0.95
+  # Sizes at which the compound-fault study puts each fault, as fractions of
+  # the smallest step of its range at which the whole suite detects it alone
+  # (TG-135.B limits): faults that are each too small to be found reliably.
+  quiet_levels: [0.5, 0.75]

@@ -1,0 +1,129 @@
+Trials: 300, root seed 0
+
+Sound machine, end-to-end offset as read: mean 0.401 mm, SD 0.166 mm, 95th percentile 0.714 mm
+
+=== TG-135.B ===
+false fails: [0, 0, 0, 0, 0, 0]
+fault                      ball_targe end_to_end laser_coin path_verif delivery_q imager_ali      suite   unique test
+encoder_offset_joint_1      1.00 mrad  1.00 mrad     (0.00)  0.40 mrad     (0.88)     (0.00)       0.40   path_v
+encoder_offset_joint_2      1.20 mrad  1.40 mrad     (0.00)  0.60 mrad     (0.31)     (0.00)       0.60   path_v
+encoder_offset_joint_3         (0.02)  1.60 mrad     (0.00)  0.40 mrad     (0.03)     (0.00)       0.40   path_v
+encoder_offset_joint_4      1.40 mrad  2.00 mrad     (0.00)  0.60 mrad     (0.00)     (0.00)       0.60   path_v
+encoder_offset_joint_5      1.00 mrad     (0.28)     (0.00)  0.60 mrad     (0.00)     (0.00)       0.60   path_v
+encoder_offset_joint_6      1.00 mrad     (0.05)     (0.00)  0.60 mrad     (0.00)     (0.00)       0.60   path_v
+thermal_expansion              (0.01)     (0.21)     (0.00)    21.00 K     (0.00)     (0.00)      21.00   path_v
+link_length                   1.80 mm    1.80 mm     (0.00)    0.60 mm     (0.07)     (0.00)       0.60   path_v
+tool_offset                   1.00 mm     (0.68)    1.20 mm     (0.00)     (0.00)     (0.00)       1.00   ball_t
+tool_tilt                   1.40 mrad     (0.51)  1.60 mrad     (0.00)     (0.00)     (0.00)       1.20   ball_t,laser_
+stale_calibration              (0.95)1.00 fraction     (0.00)0.20 fraction     (0.49)     (0.00)       0.20   path_v
+imager_shift_one               (0.91)     (0.91)     (0.00)     (0.00)     (0.18)    1.80 mm       1.80   imager
+imager_shift_both             1.20 mm    1.50 mm     (0.00)     (0.00)     (0.90)    0.90 mm       0.90   imager
+imager_tilt_one                (0.94)     (0.95)     (0.00)     (0.00)     (0.46)  1.00 mrad       1.00   imager
+imager_tilt_both            1.40 mrad  1.40 mrad     (0.00)     (0.00)     (0.70)  0.40 mrad       0.40   imager
+registration_noise            1.80 mm     (0.04)     (0.00)     (0.00)     (0.00)     (0.00)       1.80   ball_t
+registration_bias             1.20 mm    1.40 mm     (0.00)     (0.00)     (0.03)     (0.00)       1.20   ball_t
+
+=== TG-135.B, path by RMS alone ===
+false fails: [0, 0, 0, 0, 0, 0]
+fault                      ball_targe end_to_end laser_coin path_verif delivery_q imager_ali      suite   unique test
+encoder_offset_joint_1      1.00 mrad  1.00 mrad     (0.00)  0.60 mrad     (0.88)     (0.00)       0.60   path_v
+encoder_offset_joint_2      1.20 mrad  1.40 mrad     (0.00)  0.80 mrad     (0.31)     (0.00)       0.80   path_v
+encoder_offset_joint_3         (0.02)  1.60 mrad     (0.00)  0.80 mrad     (0.03)     (0.00)       0.80   path_v
+encoder_offset_joint_4      1.40 mrad  2.00 mrad     (0.00)  0.80 mrad     (0.00)     (0.00)       0.80   path_v
+encoder_offset_joint_5      1.00 mrad     (0.28)     (0.00)  0.80 mrad     (0.00)     (0.00)       0.80   path_v
+encoder_offset_joint_6      1.00 mrad     (0.05)     (0.00)  0.60 mrad     (0.00)     (0.00)       0.60   path_v
+thermal_expansion              (0.01)     (0.21)     (0.00)    30.00 K     (0.00)     (0.00)      30.00   path_v
+link_length                   1.80 mm    1.80 mm     (0.00)    0.80 mm     (0.07)     (0.00)       0.80   path_v
+tool_offset                   1.00 mm     (0.68)    1.20 mm     (0.00)     (0.00)     (0.00)       1.00   ball_t
+tool_tilt                   1.40 mrad     (0.51)  1.60 mrad     (0.00)     (0.00)     (0.00)       1.20   ball_t,laser_
+stale_calibration              (0.95)1.00 fraction     (0.00)0.40 fraction     (0.49)     (0.00)       0.40   path_v
+imager_shift_one               (0.91)     (0.91)     (0.00)     (0.00)     (0.18)    1.80 mm       1.80   imager
+imager_shift_both             1.20 mm    1.50 mm     (0.00)     (0.00)     (0.90)    0.90 mm       0.90   imager
+imager_tilt_one                (0.94)     (0.95)     (0.00)     (0.00)     (0.46)  1.00 mrad       1.00   imager
+imager_tilt_both            1.40 mrad  1.40 mrad     (0.00)     (0.00)     (0.70)  0.40 mrad       0.40   imager
+registration_noise            1.80 mm     (0.04)     (0.00)     (0.00)     (0.00)     (0.00)       1.80   ball_t
+registration_bias             1.20 mm    1.40 mm     (0.00)     (0.00)     (0.03)     (0.00)       1.20   ball_t
+
+=== MPPG 9.b ===
+false fails: [0, 0, 0, 0, 0, 0]
+fault                      ball_targe end_to_end laser_coin path_verif delivery_q imager_ali      suite   unique test
+encoder_offset_joint_1      1.00 mrad  1.00 mrad     (0.00)  0.40 mrad  1.60 mrad     (0.00)       0.40   path_v
+encoder_offset_joint_2      1.20 mrad  1.40 mrad     (0.00)  0.60 mrad  1.80 mrad     (0.00)       0.60   path_v
+encoder_offset_joint_3         (0.01)  1.80 mrad     (0.00)  0.40 mrad     (0.90)     (0.00)       0.40   path_v
+encoder_offset_joint_4      1.40 mrad  2.00 mrad     (0.00)  0.60 mrad     (0.02)     (0.00)       0.60   path_v
+encoder_offset_joint_5      1.00 mrad     (0.23)     (0.00)  0.60 mrad     (0.00)     (0.00)       0.60   path_v
+encoder_offset_joint_6      1.00 mrad     (0.03)     (0.00)  0.40 mrad     (0.00)     (0.00)       0.40   path_v
+thermal_expansion              (0.00)     (0.16)     (0.00)    21.00 K     (0.00)     (0.00)      21.00   path_v
+link_length                   1.80 mm    1.80 mm     (0.00)    0.60 mm     (0.74)     (0.00)       0.60   path_v
+tool_offset                   1.20 mm     (0.65)    1.20 mm     (0.00)     (0.30)     (0.00)       1.00   ball_t,laser_
+tool_tilt                   1.40 mrad     (0.46)  1.60 mrad     (0.00)     (0.08)     (0.00)       1.40   ball_t
+stale_calibration              (0.93)     (0.94)     (0.00)0.20 fraction     (0.81)     (0.00)       0.20   path_v
+imager_shift_one               (0.90)     (0.89)     (0.00)     (0.00)     (0.59)    1.80 mm       1.80   imager
+imager_shift_both             1.20 mm    1.50 mm     (0.00)     (0.00)    2.40 mm    0.90 mm       0.90   imager
+imager_tilt_one                (0.93)     (0.94)     (0.00)     (0.00)     (0.80)  1.00 mrad       1.00   imager
+imager_tilt_both            1.60 mrad  1.60 mrad     (0.00)     (0.00)     (0.88)  0.40 mrad       0.40   imager
+registration_noise            2.00 mm     (0.04)     (0.00)     (0.00)     (0.00)     (0.00)       2.00   ball_t
+registration_bias             1.20 mm    1.40 mm     (0.00)     (0.00)     (0.88)     (0.00)       1.20   ball_t
+
+=== CPQR tolerance level ===
+false fails: [0, 10, 0, 0, 0, 0]
+fault                      ball_targe end_to_end laser_coin path_verif delivery_q imager_ali      suite   unique test
+encoder_offset_joint_1      0.80 mrad  0.80 mrad     (0.00)  0.40 mrad     (0.88)     (0.00)       0.40   path_v
+encoder_offset_joint_2      1.00 mrad  1.20 mrad     (0.00)  0.60 mrad     (0.31)     (0.00)       0.60   path_v
+encoder_offset_joint_3         (0.33)  1.40 mrad     (0.00)  0.40 mrad     (0.03)     (0.00)       0.40   path_v
+encoder_offset_joint_4      1.20 mrad  1.60 mrad     (0.00)  0.60 mrad     (0.00)     (0.00)       0.60   path_v
+encoder_offset_joint_5      0.80 mrad     (0.65)     (0.00)  0.60 mrad     (0.00)     (0.00)       0.60   path_v
+encoder_offset_joint_6      0.80 mrad     (0.27)     (0.00)  0.60 mrad     (0.00)     (0.00)       0.60   path_v
+thermal_expansion              (0.41)     (0.55)     (0.00)    21.00 K     (0.00)     (0.00)      21.00   path_v
+link_length                   1.40 mm    1.40 mm     (0.00)    0.60 mm     (0.07)     (0.00)       0.60   path_v
+tool_offset                   0.80 mm     (0.77)    1.20 mm     (0.00)     (0.00)     (0.00)       0.80   ball_t
+tool_tilt                   1.00 mrad     (0.66)  1.60 mrad     (0.00)     (0.00)     (0.00)       1.00   ball_t
+stale_calibration         0.90 fraction0.80 fraction     (0.00)0.20 fraction     (0.49)     (0.00)       0.20   path_v
+imager_shift_one              3.00 mm    3.00 mm     (0.00)     (0.00)     (0.18)    1.80 mm       1.50   end_to,imager
+imager_shift_both             1.20 mm    1.20 mm     (0.00)     (0.00)     (0.90)    0.90 mm       0.90   
+imager_tilt_one             1.80 mrad  1.60 mrad     (0.00)     (0.00)     (0.46)  1.00 mrad       1.00   imager
+imager_tilt_both            1.20 mrad  1.20 mrad     (0.00)     (0.00)     (0.70)  0.40 mrad       0.40   imager
+registration_noise            1.60 mm     (0.15)     (0.00)     (0.00)     (0.00)     (0.00)       1.40   ball_t,end_to
+registration_bias             1.00 mm    1.20 mm     (0.00)     (0.00)     (0.03)     (0.00)       1.00   ball_t
+
+=== TG-135.B, gamma 2 % / 1 mm ===
+false fails: [0, 0, 0, 0, 0, 0]
+fault                      ball_targe end_to_end laser_coin path_verif delivery_q imager_ali      suite   unique test
+encoder_offset_joint_1      1.00 mrad  1.00 mrad     (0.00)  0.40 mrad  1.40 mrad     (0.00)       0.40   path_v
+encoder_offset_joint_2      1.20 mrad  1.40 mrad     (0.00)  0.60 mrad  1.60 mrad     (0.00)       0.60   path_v
+encoder_offset_joint_3         (0.02)  1.60 mrad     (0.00)  0.40 mrad  1.80 mrad     (0.00)       0.40   path_v
+encoder_offset_joint_4      1.40 mrad  2.00 mrad     (0.00)  0.60 mrad     (0.31)     (0.00)       0.60   path_v
+encoder_offset_joint_5      1.00 mrad     (0.28)     (0.00)  0.60 mrad     (0.01)     (0.00)       0.60   path_v
+encoder_offset_joint_6      1.00 mrad     (0.05)     (0.00)  0.60 mrad     (0.01)     (0.00)       0.60   path_v
+thermal_expansion              (0.01)     (0.21)     (0.00)    21.00 K     (0.00)     (0.00)      21.00   path_v
+link_length                   1.80 mm    1.80 mm     (0.00)    0.60 mm     (0.93)     (0.00)       0.60   path_v
+tool_offset                   1.00 mm     (0.68)    1.20 mm     (0.00)     (0.48)     (0.00)       1.00   ball_t
+tool_tilt                   1.40 mrad     (0.51)  1.60 mrad     (0.00)     (0.18)     (0.00)       1.20   ball_t,laser_
+stale_calibration              (0.95)1.00 fraction     (0.00)0.20 fraction     (0.90)     (0.00)       0.20   path_v
+imager_shift_one               (0.91)     (0.91)     (0.00)     (0.00)     (0.69)    1.80 mm       1.80   imager
+imager_shift_both             1.20 mm    1.50 mm     (0.00)     (0.00)    2.10 mm    0.90 mm       0.90   imager
+imager_tilt_one                (0.94)     (0.95)     (0.00)     (0.00)     (0.86)  1.00 mrad       1.00   imager
+imager_tilt_both            1.40 mrad  1.40 mrad     (0.00)     (0.00)     (0.90)  0.40 mrad       0.40   imager
+registration_noise            1.80 mm     (0.04)     (0.00)     (0.00)     (0.12)     (0.00)       1.80   ball_t
+registration_bias             1.20 mm    1.40 mm     (0.00)     (0.00)    2.00 mm     (0.00)       1.20   ball_t
+
+=== Action levels ===
+false fails: [0, 0, 2, 0, 0, 0]
+fault                      ball_targe end_to_end laser_coin path_verif delivery_q imager_ali      suite   unique test
+encoder_offset_joint_1      0.60 mrad  1.00 mrad     (0.01)  0.40 mrad     (0.88)     (0.00)       0.40   path_v
+encoder_offset_joint_2      0.80 mrad  1.40 mrad     (0.01)  0.40 mrad     (0.31)     (0.00)       0.40   path_v
+encoder_offset_joint_3      2.00 mrad  1.60 mrad     (0.01)  0.40 mrad     (0.03)     (0.00)       0.40   path_v
+encoder_offset_joint_4      0.80 mrad  2.00 mrad     (0.01)  0.40 mrad     (0.00)     (0.00)       0.40   path_v
+encoder_offset_joint_5      0.60 mrad     (0.28)     (0.01)  0.40 mrad     (0.00)     (0.00)       0.40   path_v
+encoder_offset_joint_6      0.60 mrad     (0.05)     (0.01)  0.40 mrad     (0.00)     (0.00)       0.40   path_v
+thermal_expansion             27.00 K     (0.21)     (0.01)    18.00 K     (0.00)     (0.00)      18.00   path_v
+link_length                   1.00 mm    1.80 mm     (0.01)    0.40 mm     (0.07)     (0.00)       0.40   path_v
+tool_offset                   0.60 mm     (0.68)    0.80 mm     (0.00)     (0.00)     (0.00)       0.60   ball_t
+tool_tilt                   0.80 mrad     (0.51)  1.00 mrad     (0.00)     (0.00)     (0.00)       0.80   ball_t
+stale_calibration         0.60 fraction1.00 fraction     (0.01)0.20 fraction     (0.49)     (0.00)       0.20   path_v
+imager_shift_one              2.10 mm     (0.91)     (0.01)     (0.00)     (0.18)    1.80 mm       1.50   ball_t,imager
+imager_shift_both             0.90 mm    1.50 mm     (0.01)     (0.00)     (0.90)    0.90 mm       0.90   
+imager_tilt_one             1.20 mrad     (0.95)     (0.01)     (0.00)     (0.46)  1.00 mrad       1.00   imager
+imager_tilt_both            0.80 mrad  1.40 mrad     (0.01)     (0.00)     (0.70)  0.40 mrad       0.40   imager
+registration_noise            1.00 mm     (0.04)     (0.01)     (0.00)     (0.00)     (0.00)       1.00   ball_t
+registration_bias             0.80 mm    1.40 mm     (0.01)     (0.00)     (0.03)     (0.00)       0.80   ball_t

@@ -1,0 +1,1624 @@
+/* RadoTester explorer.
+   One typeface, a few sizes, and every colour from the tokens below.
+   Things are separated by space and, at most, one hairline. */
+
+:root {
+  color-scheme: light;
+  --bg: #f8f8f6;         /* the page */
+  --surface: #ffffff;    /* fields, the loupes and label patches on canvases */
+  --ink: #1b1c1e;        /* text */
+  --muted: #5d6167;      /* secondary text */
+  --rule: #dcdcd7;       /* hairlines */
+  --track: #e8e8e4;      /* the empty part of a bar */
+  --accent: #1f4fd1;     /* what can be operated */
+
+  /* Pass and fail. Each also has its own shape and word. */
+  --pass: #17703f;
+  --warn: #8a5a00;
+  --fail: #b42318;
+
+  /* The dose films: from no dose to the largest dose. */
+  --film-0: #eeeeea;
+  --film-1: #b7c5ea;
+  --film-2: #5573c6;
+  --film-3: #16265c;
+  --film-ink: #1b1c1e;   /* the delivered outline and the scale bar */
+  --film-halo: #ffffff;  /* under that outline, and the planned centre */
+  --film-plan: #c2410c;  /* the planned outline, dashed */
+
+  /* Charts: three series colours, a quiet bar and one ramp for size. */
+  --series-1: #1f4fd1;
+  --series-2: #c2410c;
+  --series-3: #0f8a75;
+  --bar: #98a4c6;
+  --seq-0: #b4c0e6;
+  --seq-1: #1b2f7a;
+  /* Numbers on the confusion table: on a weak, a middle and a strong tone. */
+  --cell-weak: #000000;
+  --cell-mid: #000000;
+  --cell-strong: #ffffff;
+
+  /* The stage of the first view is dark in both themes, deliberately: the
+     one exception to the tokens above. Text on it keeps at least 4.5:1. */
+  --stage-bg: #0a0e16;
+  --stage-structure: #2b3547;
+  --stage-ghost: #8391ad;
+  --stage-ink: #eef1f6;
+  --stage-muted: #a3adc2;
+  --stage-accent: #4fd6ff;
+  --stage-warm: #ffa95e;
+  --stage-pass: #5fcf95;
+  --stage-fail: #ff8e80;
+
+  --font: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  /* Only for the numbers of the stage. */
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  --gutter: 32px;
+  --gap: 40px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #121315;
+    --surface: #1b1d20;
+    --ink: #e7e8ea;
+    --muted: #a0a4ab;
+    --rule: #2f3237;
+    --track: #282b30;
+    --accent: #8fb0ff;
+    --pass: #5fcf95;
+    --warn: #e5ad4e;
+    --fail: #ff8e80;
+    --film-0: #1b1d20;
+    --film-1: #2a3968;
+    --film-2: #5b7bd3;
+    --film-3: #d9e2ff;
+    --film-ink: #f2f3f5;
+    --film-halo: #0c0d0e;
+    --film-plan: #ff9d5c;
+    --series-1: #7d9cf5;
+    --series-2: #e07a3a;
+    --series-3: #2bb39a;
+    --bar: #5b6790;
+    --seq-0: #3d4a78;
+    --seq-1: #d5defe;
+    --cell-weak: #ffffff;
+    --cell-mid: #000000;
+    --cell-strong: #000000;
+  }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #121315;
+  --surface: #1b1d20;
+  --ink: #e7e8ea;
+  --muted: #a0a4ab;
+  --rule: #2f3237;
+  --track: #282b30;
+  --accent: #8fb0ff;
+  --pass: #5fcf95;
+  --warn: #e5ad4e;
+  --fail: #ff8e80;
+  --film-0: #1b1d20;
+  --film-1: #2a3968;
+  --film-2: #5b7bd3;
+  --film-3: #d9e2ff;
+  --film-ink: #f2f3f5;
+  --film-halo: #0c0d0e;
+  --film-plan: #ff9d5c;
+  --series-1: #7d9cf5;
+  --series-2: #e07a3a;
+  --series-3: #2bb39a;
+  --bar: #5b6790;
+  --seq-0: #3d4a78;
+  --seq-1: #d5defe;
+  --cell-weak: #ffffff;
+  --cell-mid: #000000;
+  --cell-strong: #000000;
+}
+
+/* ------------------------------------------------------------ base */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 400 15px/1.5 var(--font);
+  font-variant-numeric: tabular-nums;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+ol,
+dl,
+dd,
+figure,
+blockquote {
+  margin: 0;
+}
+
+h1 {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+h2 {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+h3,
+h4 {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+b,
+strong {
+  font-weight: 600;
+}
+
+a,
+.link {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.link {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  cursor: pointer;
+}
+
+code {
+  font: inherit;
+  font-weight: 500;
+}
+
+canvas {
+  display: block;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.quiet,
+.caption {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.quiet {
+  font-weight: 400;
+}
+
+/* ------------------------------------------------------------ page frame */
+
+.top,
+main,
+.foot {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+.top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 32px;
+  padding-top: 16px;
+  padding-bottom: 14px;
+}
+
+.name {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 12px;
+}
+
+.name b {
+  font-size: 18px;
+}
+
+.name span {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.name a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.back {
+  font-size: 14px;
+}
+
+main {
+  padding-top: 20px;
+  padding-bottom: 48px;
+  border-top: 1px solid var(--rule);
+}
+
+.foot {
+  padding-bottom: 32px;
+  font-size: 13px;
+}
+
+.boot-note,
+.problem {
+  max-width: 70ch;
+  color: var(--fail);
+}
+
+.boot-note:not([role]) {
+  color: var(--muted);
+}
+
+/* A view is a column of sections with the same space between them. */
+.view {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.view > h1 + .lead {
+  margin-top: -32px;
+}
+
+.lead {
+  max-width: 75ch;
+  color: var(--muted);
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+
+.stack > h2 + .caption {
+  margin-top: -8px;
+}
+
+.two-up,
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--gap);
+  align-items: start;
+}
+
+/* ------------------------------------------------------------ small parts */
+
+/* Pass and fail marks: a shape and a word in the semantic colour. */
+.mark {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* The shape stands on the baseline of the word, about as tall as a capital. */
+.mark::before {
+  content: "";
+  display: inline-block;
+  width: 0.62em;
+  height: 0.62em;
+  margin-right: 0.4em;
+}
+
+.mark-pass {
+  color: var(--pass);
+}
+
+.mark-pass::before {
+  border: 0.14em solid currentColor;
+  border-radius: 50%;
+}
+
+.mark-fail {
+  color: var(--fail);
+}
+
+.mark-fail::before {
+  background: currentColor;
+  transform: rotate(45deg) scale(0.8);
+}
+
+.mark-warn {
+  color: var(--warn);
+}
+
+.mark-warn::before {
+  background: currentColor;
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+}
+
+.mark-none {
+  color: var(--muted);
+}
+
+.mark-none::before {
+  height: 0.14em;
+  background: currentColor;
+  vertical-align: 0.24em;
+}
+
+details {
+  font-size: 14px;
+}
+
+summary {
+  width: fit-content;
+  color: var(--accent);
+  cursor: pointer;
+}
+
+details > :not(summary) {
+  max-width: 75ch;
+  margin-top: 8px;
+}
+
+details h4 {
+  margin-top: 16px;
+}
+
+details ul {
+  padding-left: 18px;
+}
+
+blockquote {
+  padding-left: 14px;
+  border-left: 1px solid var(--rule);
+}
+
+cite {
+  color: var(--muted);
+  font-style: normal;
+}
+
+/* Two columns of label and value. */
+.lines {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 4px 16px;
+}
+
+.lines dt {
+  color: var(--muted);
+}
+
+.lines dd {
+  text-align: right;
+}
+
+.points {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 75ch;
+  padding: 0;
+  list-style: none;
+}
+
+.points ul {
+  margin: 4px 0;
+  padding-left: 18px;
+}
+
+/* A table wider than a narrow screen scrolls inside its own box. */
+.scroll {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.tip {
+  position: absolute;
+  z-index: 10;
+  max-width: 280px;
+  padding: 6px 9px;
+  border-radius: 4px;
+  background: var(--ink);
+  color: var(--bg);
+  font-size: 13px;
+  line-height: 1.4;
+  pointer-events: none;
+}
+
+/* ------------------------------------------------------------ charts (SVG) */
+
+.chart-host {
+  width: 100%;
+  max-width: 1000px;
+  min-width: 0;
+}
+
+.chart {
+  display: block;
+  max-width: 100%;
+  overflow: visible;
+}
+
+.chart text {
+  font-family: var(--font);
+  font-size: 12px;
+}
+
+.chart .grid {
+  stroke: var(--rule);
+}
+
+.chart .axis {
+  stroke: var(--muted);
+}
+
+.chart .tick,
+.chart .axis-label {
+  fill: var(--muted);
+}
+
+.chart .tick {
+  font-size: 11px;
+}
+
+.chart .threshold {
+  stroke: var(--ink);
+  stroke-width: 1.5;
+  stroke-dasharray: 6 4;
+}
+
+.chart .threshold-label,
+.chart .point-label,
+.chart .span-label,
+.chart .bar-value {
+  fill: var(--ink);
+}
+
+.chart .mark-line {
+  stroke: var(--ink);
+}
+
+.chart .span {
+  fill: var(--series-2);
+  opacity: 0.14;
+}
+
+.slot-1 {
+  --c: var(--series-1);
+}
+
+.slot-2 {
+  --c: var(--series-2);
+}
+
+.slot-3 {
+  --c: var(--series-3);
+}
+
+.chart .series-line {
+  fill: none;
+  stroke: var(--c, var(--series-1));
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+
+.chart .series-line.is-dashed {
+  stroke-dasharray: 7 4;
+}
+
+.chart .marker {
+  fill: var(--c, var(--series-1));
+  stroke: var(--bg);
+  stroke-width: 2;
+  paint-order: stroke;
+}
+
+.chart .band {
+  fill: var(--series-1);
+  opacity: 0.14;
+}
+
+.chart .whisker {
+  stroke: var(--series-1);
+  stroke-width: 1.5;
+}
+
+.chart .dot {
+  fill: var(--bg);
+  stroke: var(--series-1);
+  stroke-width: 2;
+}
+
+.chart .dot-key {
+  fill: var(--series-1);
+  stroke: var(--bg);
+}
+
+.chart .strip-bar,
+.chart .bar-plain {
+  fill: var(--bar);
+}
+
+.chart .bar-key {
+  fill: var(--series-1);
+}
+
+.chart .bar-ref {
+  fill: var(--track);
+  stroke: var(--muted);
+}
+
+.chart .bar-label {
+  fill: var(--ink);
+  font-size: 13px;
+}
+
+.chart .bar-label-key {
+  font-weight: 600;
+}
+
+.chart .interval {
+  stroke: var(--ink);
+  stroke-width: 1.5;
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  padding: 0;
+  list-style: none;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.legend li {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.key {
+  flex: none;
+  width: 11px;
+  height: 11px;
+  background: var(--c);
+}
+
+.key-circle {
+  border-radius: 50%;
+}
+
+.key-open {
+  border: 2px solid var(--c);
+  background: none;
+}
+
+.key-triangle {
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+}
+
+.key-line {
+  width: 22px;
+  height: 0;
+  border-top: 2px solid var(--c);
+  background: none;
+}
+
+.key-dashed {
+  border-top-style: dashed;
+}
+
+/* ------------------------------------------------------------ view 1: break the machine */
+
+/* The first view fills the window: controls, the verdict line, and the
+   stage taking the rest of the height. */
+body[data-view="break"] {
+  display: flex;
+  flex-direction: column;
+  min-height: 100svh;
+}
+
+body[data-view="break"] .top,
+body[data-view="break"] main {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+
+body[data-view="break"] main {
+  display: flex;
+  flex: 1 0 auto;
+  flex-direction: column;
+  padding: 0;
+}
+
+body[data-view="break"] .foot {
+  display: none;
+}
+
+.view-break {
+  flex: 1 0 auto;
+  gap: 0;
+}
+
+.view-break > .controls,
+.view-break > .verdict {
+  padding-right: var(--gutter);
+  padding-left: var(--gutter);
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 10px 32px;
+  padding-top: 14px;
+  padding-bottom: 14px;
+}
+
+.field {
+  display: grid;
+  grid-template-columns: auto auto;
+  align-items: center;
+  gap: 2px 10px;
+}
+
+.field label {
+  grid-column: 1 / -1;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+select {
+  max-width: 100%;
+  padding: 6px 10px;
+  border: 1px solid var(--ink);
+  border-radius: 4px;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 500;
+}
+
+input[type="range"] {
+  width: 180px;
+  height: 34px;
+  margin: 0;
+  accent-color: var(--accent);
+}
+
+.size-value {
+  min-width: 6.5ch;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.try {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 18px;
+  padding-bottom: 6px;
+}
+
+.try span {
+  color: var(--muted);
+}
+
+.try a[aria-current] {
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 2px 0 var(--ink);
+}
+
+/* The verdict line: three short parts between hairlines. */
+.verdict {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 0;
+  padding-top: 12px;
+  padding-bottom: 14px;
+  border-top: 1px solid var(--rule);
+  font-size: 19px;
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.verdict-part {
+  padding: 0 20px;
+}
+
+.verdict-part:first-child {
+  padding-left: 0;
+}
+
+.verdict-part + .verdict-part {
+  border-left: 1px solid var(--rule);
+}
+
+.verdict .quiet {
+  font-size: 15px;
+}
+
+/* The Pass or Fail of the dose: the one filled mark of the page. */
+.badge {
+  display: inline-block;
+  padding: 1px 12px 1px 10px;
+  border-radius: 999px;
+  font-size: 16px;
+  vertical-align: 2px;
+}
+
+.badge.mark-pass {
+  background: var(--pass);
+  color: var(--bg);
+}
+
+.badge.mark-fail {
+  background: var(--fail);
+  color: var(--bg);
+}
+
+/* The stage. Its tokens are dark in both themes. */
+.stage {
+  --ink: var(--stage-ink);
+  --muted: var(--stage-muted);
+  --accent: var(--stage-accent);
+  --pass: var(--stage-pass);
+  --fail: var(--stage-fail);
+  position: relative;
+  flex: 1 0 auto;
+  min-height: 440px;
+  overflow: clip;
+  background: var(--stage-bg);
+  color: var(--stage-ink);
+}
+
+.stage-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.stage-buttons {
+  position: absolute;
+  z-index: 1;
+  top: 18px;
+  right: var(--gutter);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.stage-button {
+  padding: 8px 14px;
+  border: 1px solid var(--stage-muted);
+  border-radius: 4px;
+  background: var(--stage-bg);
+  color: var(--stage-ink);
+  font: 500 14px/1.3 var(--font);
+  cursor: pointer;
+  transition: background-color 120ms, color 120ms, border-color 120ms;
+}
+
+.stage-button:hover {
+  border-color: var(--stage-ink);
+}
+
+.stage-button[aria-expanded="true"] {
+  border-color: var(--stage-ink);
+  background: var(--stage-ink);
+  color: var(--stage-bg);
+}
+
+.stage-note {
+  position: absolute;
+  bottom: 72px;
+  left: var(--gutter);
+  color: var(--stage-muted);
+  font-size: 12px;
+}
+
+/* The routine tests along the foot of the stage. */
+.hud {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 24px;
+  margin: 0;
+  padding: 16px var(--gutter) 20px;
+  border-top: 1px solid var(--stage-structure);
+  list-style: none;
+  font-size: 14px;
+}
+
+/* Before the sweep reaches a test, its mark is dimmed and its name quiet. */
+.hud-item {
+  position: relative;
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  color: var(--stage-muted);
+}
+
+.hud-mark {
+  opacity: 0.7;
+  transition: opacity 160ms;
+}
+
+.hud-item.is-lit {
+  color: var(--stage-ink);
+}
+
+.hud-item.is-lit .hud-mark {
+  opacity: 1;
+}
+
+.hud-value {
+  color: var(--stage-muted);
+  font-family: var(--mono);
+  font-size: 13px;
+}
+
+/* A check pulse when the sweep reaches the positions a test uses. */
+.hud-item::after {
+  content: "";
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  bottom: -6px;
+  left: -8px;
+  border: 1px solid var(--stage-accent);
+  border-radius: 4px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.hud-item.is-ping::after {
+  animation: ping 700ms ease-out;
+}
+
+.hud-item.is-running .hud-mark {
+  animation: tick 260ms steps(2) infinite;
+}
+
+@keyframes ping {
+  from {
+    opacity: 1;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: scale(1.08);
+  }
+}
+
+@keyframes tick {
+  50% {
+    opacity: 0.55;
+  }
+}
+
+/* The dose dialog. */
+.dose-dialog {
+  width: min(880px, calc(100vw - 32px));
+  max-height: calc(100svh - 32px);
+  padding: 22px 26px 26px;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.dose-dialog[open] {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  animation: rise 160ms ease-out;
+}
+
+.dose-dialog::backdrop {
+  background: rgba(5, 8, 14, 0.62);
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+.panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.close-button {
+  padding: 5px 12px;
+  border: 1px solid var(--muted);
+  border-radius: 4px;
+  background: none;
+  color: var(--ink);
+  font: 500 14px/1.3 var(--font);
+  cursor: pointer;
+}
+
+.close-button:hover {
+  border-color: var(--ink);
+}
+
+/* The side panel, closed when the page opens. */
+.side-panel {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: min(480px, 100vw);
+  padding: 18px 24px 40px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border-left: 1px solid var(--rule);
+  background: var(--bg);
+  transform: translateX(100%);
+  transition: transform 180ms ease-out;
+}
+
+.side-panel.is-open {
+  transform: none;
+}
+
+.side-panel:focus {
+  outline: none;
+}
+
+.panel-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+}
+
+.panel-section > h2 + .caption {
+  margin-top: -6px;
+}
+
+.panel-more {
+  gap: 14px;
+}
+
+.side-panel .survey {
+  grid-template-columns: minmax(0, 1fr) !important;
+}
+
+.side-panel .survey-text {
+  grid-column: auto !important;
+}
+
+.deep-links {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* Dose. */
+.films {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.films figure {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.films figcaption {
+  font-size: 13px;
+}
+
+.film {
+  width: 100%;
+  aspect-ratio: 1;
+}
+
+.loupe {
+  width: 104px;
+  height: 104px;
+  margin: 2px auto 0;
+}
+
+/* Tests: one line each. */
+.tests {
+  container-type: inline-size;
+  padding: 0;
+  list-style: none;
+  font-size: 14px;
+}
+
+/* In a narrow column the limit goes under the reading. */
+@container (max-width: 400px) {
+  .test-reading .quiet {
+    display: block;
+  }
+}
+
+.tests li {
+  display: grid;
+  grid-template-columns: 3.6em minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 2px 12px;
+  padding: 9px 0;
+}
+
+.tests li + li {
+  border-top: 1px solid var(--rule);
+}
+
+.test-reading {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.notes dt {
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+/* Classifier. */
+.answer {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.answer-name {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.candidates {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 6px;
+  padding: 0;
+  list-style: none;
+  font-size: 13px;
+}
+
+.candidates li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 3px 12px;
+}
+
+.candidate-bar,
+.gap-track {
+  position: relative;
+  height: 4px;
+  background: var(--track);
+}
+
+.candidate-bar {
+  grid-column: 1 / -1;
+}
+
+.candidate-bar span,
+.gap-track span {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  background: var(--bar);
+}
+
+.candidates li:first-child .candidate-bar span {
+  background: var(--ink);
+}
+
+.survey {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px var(--gap);
+  align-items: start;
+}
+
+.survey figure,
+.survey-text {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  font-size: 14px;
+}
+
+.sky {
+  width: 100%;
+  max-width: 420px;
+  aspect-ratio: 1;
+}
+
+.sky-note {
+  min-height: 1.5em;
+  color: var(--muted);
+}
+
+.gaps {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.gap {
+  display: grid;
+  grid-template-columns: 5em minmax(0, 1fr) 6em;
+  align-items: center;
+  gap: 10px;
+}
+
+.gap-value {
+  text-align: right;
+}
+
+.explanation {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 75ch !important;
+}
+
+.recorded {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.recorded ul,
+.review-note ul {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-left: 18px;
+}
+
+.review-note {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 12px;
+  border-top: 1px solid var(--rule);
+  font-size: 14px;
+}
+
+/* ------------------------------------------------------------ view 2: what the tests catch */
+
+table {
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+th {
+  font-weight: 400;
+  text-align: left;
+}
+
+thead th {
+  padding: 0 8px 8px;
+  vertical-align: bottom;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.matrix {
+  width: 100%;
+}
+
+.matrix thead th {
+  font-size: 13px;
+}
+
+.matrix td,
+.matrix tbody th {
+  padding: 0;
+  border-top: 1px solid var(--rule);
+}
+
+.matrix tbody th {
+  padding: 0 12px 0 0;
+  white-space: nowrap;
+}
+
+.matrix thead th:first-child {
+  padding-left: 0;
+}
+
+.matrix .group-row th {
+  padding: 16px 0 6px;
+  border-top: 0;
+  font-weight: 600;
+}
+
+.matrix .group-row:first-child th {
+  padding-top: 4px;
+}
+
+.cell {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 36px;
+  padding: 4px 6px 8px;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+
+.cell-caught {
+  background: color-mix(in oklab, var(--series-1) 14%, transparent);
+}
+
+.cell-partial {
+  background: repeating-linear-gradient(135deg, var(--rule) 0 2px, transparent 2px 7px);
+}
+
+.cell-partial .cell-text {
+  padding: 0 4px;
+  background: var(--bg);
+}
+
+.cell-never {
+  color: var(--muted);
+}
+
+/* Under a size: the part of the fault's range over which the test catches it. */
+.cell-range {
+  position: absolute;
+  right: 6px;
+  bottom: 3px;
+  left: 6px;
+  height: 2px;
+}
+
+.cell-range span {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  background: var(--series-1);
+}
+
+.cell:hover {
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+
+.cell.is-active {
+  box-shadow: inset 0 0 0 2px var(--ink);
+}
+
+.days {
+  padding: 0 0 0 12px !important;
+  white-space: nowrap;
+}
+
+.findings {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 24px var(--gap);
+}
+
+.findings article,
+.cards article {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 18px;
+}
+
+/* ------------------------------------------------------------ view 3: the classifier */
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 24px var(--gap);
+}
+
+.stat-value {
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.confusion {
+  font-size: 11px;
+}
+
+.confusion th {
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.confusion tbody th {
+  padding: 0 10px 0 0;
+}
+
+.confusion thead th {
+  height: 84px;
+  padding: 0 0 6px;
+  font-weight: 400;
+  text-align: center;
+}
+
+.confusion thead th span {
+  display: inline-block;
+  color: var(--muted);
+  font-size: 12px;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+}
+
+.confusion thead th.corner {
+  color: var(--muted);
+  text-align: left;
+}
+
+.confusion td {
+  padding: 0;
+  border: 1px solid var(--bg);
+}
+
+.cm {
+  display: block;
+  width: 34px;
+  height: 26px;
+  padding: 0;
+  border: 0;
+  background: color-mix(in oklab, var(--seq-1) var(--share), var(--surface));
+  color: var(--cell-weak);
+  font: inherit;
+  cursor: pointer;
+}
+
+.cm-mid {
+  color: var(--cell-mid);
+}
+
+.cm-strong {
+  color: var(--cell-strong);
+}
+
+.cm-pair {
+  box-shadow: inset 0 0 0 2px var(--series-2);
+}
+
+.cm:hover,
+.cm.is-active {
+  box-shadow: inset 0 0 0 2px var(--ink), inset 0 0 0 3px var(--surface);
+}
+
+.cell-note {
+  min-height: 1.5em;
+  font-weight: 500;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 24px var(--gap);
+}
+
+.cards .lines {
+  font-size: 13px;
+}
+
+.plain-table th,
+.plain-table td {
+  padding: 6px 24px 6px 0;
+  white-space: nowrap;
+}
+
+.plain-table tbody th,
+.plain-table td {
+  border-top: 1px solid var(--rule);
+}
+
+/* ------------------------------------------------------------ view 4: error budget */
+
+.films-three {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 280px));
+  gap: 24px var(--gap);
+}
+
+/* ------------------------------------------------------------ wider screens */
+
+@media (min-width: 900px) {
+  .two-up {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .survey {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .survey-text {
+    grid-column: 1 / -1;
+  }
+
+  .points-wide {
+    display: block;
+    max-width: none;
+    columns: 2;
+    column-gap: var(--gap);
+  }
+
+  .points-wide > li {
+    margin-bottom: 10px;
+    break-inside: avoid;
+  }
+}
+
+@media (min-width: 1200px) {
+  .split {
+    grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+  }
+
+  .split > :last-child {
+    position: sticky;
+    top: 16px;
+  }
+
+  .survey {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .survey-text {
+    grid-column: auto;
+  }
+}
+
+/* ------------------------------------------------------------ narrow screens */
+
+@media (max-width: 700px) {
+  :root {
+    --gutter: 16px;
+    --gap: 24px;
+  }
+
+  .verdict {
+    font-size: 17px;
+  }
+
+  .verdict-part {
+    padding: 0;
+  }
+
+  .verdict-part + .verdict-part {
+    width: 100%;
+    border-left: 0;
+  }
+
+  /* The stage keeps a picture of its own height; the tests and buttons
+     follow under it. */
+  .stage {
+    display: flex;
+    flex: none;
+    flex-direction: column;
+    min-height: 0;
+  }
+
+  .stage-canvas {
+    position: static;
+    height: max(420px, 112vw);
+  }
+
+  .stage-buttons,
+  .stage-note,
+  .hud {
+    position: static;
+  }
+
+  .stage-buttons {
+    order: 3;
+    justify-content: flex-start;
+    padding: 0 var(--gutter) 18px;
+  }
+
+  .stage-note {
+    padding: 0 var(--gutter) 6px;
+  }
+
+  .hud {
+    flex-direction: column;
+    gap: 6px;
+    padding: 12px var(--gutter);
+    border-top: 0;
+  }
+
+  .field,
+  .field select,
+  .field-size input {
+    width: 100%;
+  }
+
+  .field {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .matrix tbody th {
+    min-width: 132px;
+    white-space: normal;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}

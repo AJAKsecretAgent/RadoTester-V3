@@ -1,0 +1,3381 @@
+{
+ "trials": 300,
+ "passes_of_the_suite_per_machine": 1,
+ "detection_level": 0.95,
+ "confidence_level": 0.95,
+ "range_source": [
+  "These ranges are this project's choice and are NOT tolerances, specifications or measured values of any machine.",
+  "Each was set so that the fault, alone on an otherwise error-free machine, fails at least one QA test at the end of its range in most of the ways it can occur."
+ ],
+ "zero_count_upper_bounds": {
+  "wilson_two_sided": 0.012642971224546034,
+  "clopper_pearson_two_sided": 0.012220974694293552,
+  "clopper_pearson_one_sided": 0.009936081944457708
+ },
+ "false_fails": {
+  "TG-135.B": {
+   "suite": {
+    "count": 0,
+    "share": 0.0,
+    "wilson": [
+     0.0,
+     0.012642971224546034
+    ]
+   },
+   "tests": {
+    "ball_target": {
+     "count": 0,
+     "share": 0.0,
+     "wilson": [
+      0.0,
+      0.012642971224546034
+     ],
+     "runs_per_year": 365.0,
+     "naive_per_year": 0.0,
+     "naive_per_year_upper": 4.614684496959303
+    },
+    "end_to_end": {
+     "count": 0,
+     "share": 0.0,
+     "wilson": [
+      0.0,
+      0.012642971224546034
+     ],
+     "runs_per_year": 12.166666666666666,
+     "naive_per_year": 0.0,
+     "naive_per_year_upper": 0.15382281656531008
+    },
+    "laser_coincidence": {
+     "count": 0,
+     "share": 0.0,
+     "wilson": [
+      0.0,
+      0.012642971224546034
+     ],
+     "runs_per_year": 4.010989010989011,
+     "naive_per_year": 0.0,
+     "naive_per_year_upper": 0.05071081864790442
+    },
+    "path_verification": {
+     "count": 0,
+     "share": 0.0,
+     "wilson": [
+      0.0,
+      0.012642971224546034
+     ],
+     "runs_per_year": 1.0,
+     "naive_per_year": 0.0,
+     "naive_per_year_upper": 0.012642971224546034
+    },
+    "delivery_qa": {
+     "count": 0,
+     "share": 0.0,
+     "wilson": [
+      0.0,
+      0.012642971224546034
+     ],
+     "runs_per_year": 12.166666666666666,
+     "naive_per_year": 0.0,
+     "naive_per_year_upper": 0.15382281656531008
+    },
+    "imager_alignment": {
+     "count": 0,
+     "share": 0.0,
+     "wilson": [
+      0.0,
+      0.012642971224546034
+     ],
+     "runs_per_year": 12.166666666666666,
+     "naive_per_year": 0.0,
+     "naive_per_year_upper": 0.15382281656531008
+    }
+   }
+  },
+  "TG-135.B, path by RMS alone": {
+   "suite": {
+    "count": 0,
+    "share": 0.0,
+    "wilson": [
+     0.0,
+     0.012642971224546034
+    ]
+   },
+   "tests": {
+    "ball_target": {
+     "count": 0,
+     "share": 0.0,
+     "wilson": [
+      0.0,
+      0.012642971224546034
+     ],
+     "runs_per_year": 365.0,
+     "naive_per_year": 0.0,
+     "naive_per_year_upper": 4.614684496959303
+    },
+    "end_to_end": {
+     "count": 0,
+     "share": 0.0,
+     "wilson": [
+      0.0,
+      0.012642971224546034
+     ],
+     "runs_per_year": 12.166666666666666,
+     "naive_per_year": 0.0,
+     "naive_per_year_upper": 0.15382281656531008
+    },
+    "laser_coincidence": {
+     "count": 0,
+     "share": 0.0,
+     "wilson": [
+      0.0,
+      0.012642971224546034
+     ],
+     "runs_per_year": 4.010989010989011,
+     "naive_per_year": 0.0,
+     "naive_per_year_upper": 0.05071081864790442
+    },
+    "path_verification": {
+     "count": 0,
+     "share": 0.0,
+     "wilson": [
+      0.0,
+      0.012642971224546034
+     ],
+     "runs_per_year": 1.0,
+     "naive_per_year": 0.0,
+     "naive_per_year_upper": 0.012642971224546034
+    },
+    "delivery_qa": {
+     "count": 0,
+     "share": 0.0,
+     "wilson": [
+      0.0,
+      0.012642971224546034
+     ],
+     "runs_per_year": 12.166666666666666,
+     "naive_per_year": 0.0,
+     "naive_per_year_upper": 0.15382281656531008
+    },
+    "imager_alignment": {
+     "count": 0,
+     "share": 0.0,
+     "wilson": [
+      0.0,
+      0.012642971224546034
+     ],
+     "runs_per_year": 12.166666666666666,
+     "naive_per_year": 0.0,
+     "naive_per_year_upper": 0.15382281656531008
+    }
+   }
+  },
+  "MPPG 9.b": {
+   "suite": {
+    "count": 0,
+    "share": 0.0,
+    "wilson": [
+     0.0,
+     0.012642971224546034
+    ]
+   },
+   "tests": {
+    "ball_target": {
+     "count": 0,
+     "share": 0.0,
+     "wilson": [
+      0.0,
+      0.012642971224546034
+     ],
+     "runs_per_year": 365.0,
+     "naive_per_year": 0.0,
+     "naive_per_year_upper": 4.614684496959303
+    },
+    "end_to_end": {
+     "count": 0,
+     "share": 0.0,
+     "wilson": [
+      0.0,
+      0.012642971224546034
+     ],
+     "runs_per_year": 12.166666666666666,
+     "naive_per_year": 0.0,
+     "naive_per_year_upper": 0.15382281656531008
+    },
+    "laser_coincidence": {
+     "count": 0,
+     "share": 0.0,
+     "wilson": [
+      0.0,
+      0.012642971224546034
+     ],
+     "runs_per_year": 4.010989010989011,
+     "naive_per_year": 0.0,
+     "naive_per_year_upper": 0.05071081864790442
+    },
+    "path_verification": {
+     "count": 0,
+     "share": 0.0,
+     "wilson": [
+      0.0,
+      0.012642971224546034
+     ],
+     "runs_per_year": 1.0,
+     "naive_per_year": 0.0,
+     "naive_per_year_upper": 0.012642971224546034
+    },
+    "delivery_qa": {
+     "count": 0,
+     "share": 0.0,
+     "wilson": [
+      0.0,
+      0.012642971224546034
+     ],
+     "runs_per_year": 12.166666666666666,
+     "naive_per_year": 0.0,
+     "naive_per_year_upper": 0.15382281656531008
+    },
+    "imager_alignment": {
+     "count": 0,
+     "share": 0.0,
+     "wilson": [
+      0.0,
+      0.012642971224546034
+     ],
+     "runs_per_year": 12.166666666666666,
+     "naive_per_year": 0.0,
+     "naive_per_year_upper": 0.15382281656531008
+    }
+   }
+  },
+  "CPQR tolerance level": {
+   "suite": {
+    "count": 10,
+    "share": 0.03333333333333333,
+    "wilson": [
+     0.01820494733885481,
+     0.06026182580405482
+    ]
+   },
+   "tests": {
+    "ball_target": {
+     "count": 0,
+     "share": 0.0,
+     "wilson": [
+      0.0,
+      0.012642971224546034
+     ],
+     "runs_per_year": 365.0,
+     "naive_per_year": 0.0,
+     "naive_per_year_upper": 4.614684496959303
+    },
+    "end_to_end": {
+     "count": 10,
+     "share": 0.03333333333333333,
+     "wilson": [
+      0.01820494733885481,
+      0.06026182580405482
+     ],
+     "runs_per_year": 12.166666666666666,
+     "naive_per_year": 0.4055555555555555,
+     "naive_per_year_upper": 0.7331855472826669
+    },
+    "laser_coincidence": {
+     "count": 0,
+     "share": 0.0,
+     "wilson": [
+      0.0,
+      0.012642971224546034
+     ],
+     "runs_per_year": 4.010989010989011,
+     "naive_per_year": 0.0,
+     "naive_per_year_upper": 0.05071081864790442
+    },
+    "path_verification": {
+     "count": 0,
+     "share": 0.0,
+     "wilson": [
+      0.0,
+      0.012642971224546034
+     ],
+     "runs_per_year": 1.0,
+     "naive_per_year": 0.0,
+     "naive_per_year_upper": 0.012642971224546034
+    },
+    "delivery_qa": {
+     "count": 0,
+     "share": 0.0,
+     "wilson": [
+      0.0,
+      0.012642971224546034
+     ],
+     "runs_per_year": 12.166666666666666,
+     "naive_per_year": 0.0,
+     "naive_per_year_upper": 0.15382281656531008
+    },
+    "imager_alignment": {
+     "count": 0,
+     "share": 0.0,
+     "wilson": [
+      0.0,
+      0.012642971224546034
+     ],
+     "runs_per_year": 12.166666666666666,
+     "naive_per_year": 0.0,
+     "naive_per_year_upper": 0.15382281656531008
+    }
+   }
+  },
+  "TG-135.B, gamma 2 % / 1 mm": {
+   "suite": {
+    "count": 0,
+    "share": 0.0,
+    "wilson": [
+     0.0,
+     0.012642971224546034
+    ]
+   },
+   "tests": {
+    "ball_target": {
+     "count": 0,
+     "share": 0.0,
+     "wilson": [
+      0.0,
+      0.012642971224546034
+     ],
+     "runs_per_year": 365.0,
+     "naive_per_year": 0.0,
+     "naive_per_year_upper": 4.614684496959303
+    },
+    "end_to_end": {
+     "count": 0,
+     "share": 0.0,
+     "wilson": [
+      0.0,
+      0.012642971224546034
+     ],
+     "runs_per_year": 12.166666666666666,
+     "naive_per_year": 0.0,
+     "naive_per_year_upper": 0.15382281656531008
+    },
+    "laser_coincidence": {
+     "count": 0,
+     "share": 0.0,
+     "wilson": [
+      0.0,
+      0.012642971224546034
+     ],
+     "runs_per_year": 4.010989010989011,
+     "naive_per_year": 0.0,
+     "naive_per_year_upper": 0.05071081864790442
+    },
+    "path_verification": {
+     "count": 0,
+     "share": 0.0,
+     "wilson": [
+      0.0,
+      0.012642971224546034
+     ],
+     "runs_per_year": 1.0,
+     "naive_per_year": 0.0,
+     "naive_per_year_upper": 0.012642971224546034
+    },
+    "delivery_qa": {
+     "count": 0,
+     "share": 0.0,
+     "wilson": [
+      0.0,
+      0.012642971224546034
+     ],
+     "runs_per_year": 12.166666666666666,
+     "naive_per_year": 0.0,
+     "naive_per_year_upper": 0.15382281656531008
+    },
+    "imager_alignment": {
+     "count": 0,
+     "share": 0.0,
+     "wilson": [
+      0.0,
+      0.012642971224546034
+     ],
+     "runs_per_year": 12.166666666666666,
+     "naive_per_year": 0.0,
+     "naive_per_year_upper": 0.15382281656531008
+    }
+   }
+  },
+  "Action levels": {
+   "suite": {
+    "count": 2,
+    "share": 0.006666666666666667,
+    "wilson": [
+     0.0018301483579117855,
+     0.023977583250306973
+    ]
+   },
+   "tests": {
+    "ball_target": {
+     "count": 0,
+     "share": 0.0,
+     "wilson": [
+      0.0,
+      0.012642971224546034
+     ],
+     "runs_per_year": 365.0,
+     "naive_per_year": 0.0,
+     "naive_per_year_upper": 4.614684496959303
+    },
+    "end_to_end": {
+     "count": 0,
+     "share": 0.0,
+     "wilson": [
+      0.0,
+      0.012642971224546034
+     ],
+     "runs_per_year": 12.166666666666666,
+     "naive_per_year": 0.0,
+     "naive_per_year_upper": 0.15382281656531008
+    },
+    "laser_coincidence": {
+     "count": 2,
+     "share": 0.006666666666666667,
+     "wilson": [
+      0.0018301483579117855,
+      0.023977583250306973
+     ],
+     "runs_per_year": 4.010989010989011,
+     "naive_per_year": 0.026739926739926742,
+     "naive_per_year_upper": 0.09617382292705544
+    },
+    "path_verification": {
+     "count": 0,
+     "share": 0.0,
+     "wilson": [
+      0.0,
+      0.012642971224546034
+     ],
+     "runs_per_year": 1.0,
+     "naive_per_year": 0.0,
+     "naive_per_year_upper": 0.012642971224546034
+    },
+    "delivery_qa": {
+     "count": 0,
+     "share": 0.0,
+     "wilson": [
+      0.0,
+      0.012642971224546034
+     ],
+     "runs_per_year": 12.166666666666666,
+     "naive_per_year": 0.0,
+     "naive_per_year_upper": 0.15382281656531008
+    },
+    "imager_alignment": {
+     "count": 0,
+     "share": 0.0,
+     "wilson": [
+      0.0,
+      0.012642971224546034
+     ],
+     "runs_per_year": 12.166666666666666,
+     "naive_per_year": 0.0,
+     "naive_per_year_upper": 0.15382281656531008
+    }
+   }
+  }
+ },
+ "one_change_at_a_time": {
+  "TG-135.B": {
+   "false_fails": 0,
+   "thresholds": [
+    0.4,
+    0.6,
+    0.4,
+    0.6,
+    0.6,
+    0.6,
+    21.0,
+    0.6,
+    1.0,
+    1.2,
+    0.2,
+    1.8,
+    0.9,
+    1.0,
+    0.4,
+    1.8,
+    1.2
+   ],
+   "earlier": [],
+   "days_at_primary_size": [
+    156.50862068965517,
+    156.21,
+    177.475,
+    175.8,
+    170.46333333333334,
+    175.22,
+    171.95804195804195,
+    167.37666666666667,
+    1.4743150684931507,
+    2.356896551724138,
+    147.51006711409397,
+    4.980902777777778,
+    9.586666666666666,
+    3.1964912280701756,
+    11.952542372881355,
+    0.5506993006993007,
+    0.645
+   ]
+  },
+  "Daily limit alone": {
+   "false_fails": 0,
+   "thresholds": [
+    0.4,
+    0.6,
+    0.4,
+    0.6,
+    0.6,
+    0.6,
+    21.0,
+    0.6,
+    0.6,
+    0.8,
+    0.2,
+    1.5,
+    0.9,
+    1.0,
+    0.4,
+    1.0,
+    0.8
+   ],
+   "earlier": [
+    "tool_offset",
+    "tool_tilt",
+    "imager_shift_one",
+    "registration_noise",
+    "registration_bias"
+   ],
+   "days_at_primary_size": [
+    33.85451505016722,
+    11.468333333333334,
+    175.655,
+    72.37666666666667,
+    2.32,
+    1.7133333333333334,
+    72.31186440677966,
+    36.94833333333333,
+    0.5,
+    0.5,
+    64.40604026845638,
+    0.9982817869415808,
+    0.5,
+    0.8512110726643599,
+    2.9328859060402683,
+    0.5,
+    0.5
+   ]
+  },
+  "Laser limit alone": {
+   "false_fails": 2,
+   "thresholds": [
+    0.4,
+    0.6,
+    0.4,
+    0.6,
+    0.6,
+    0.6,
+    21.0,
+    0.6,
+    0.8,
+    1.0,
+    0.2,
+    1.8,
+    0.9,
+    1.0,
+    0.4,
+    1.8,
+    1.2
+   ],
+   "earlier": [
+    "tool_offset",
+    "tool_tilt"
+   ],
+   "days_at_primary_size": [
+    155.56379310344826,
+    155.29666666666665,
+    176.56166666666667,
+    174.88666666666666,
+    169.55,
+    174.30666666666667,
+    171.0,
+    166.46333333333334,
+    2.6483333333333334,
+    3.795,
+    146.59060402684563,
+    4.980902777777778,
+    9.586666666666666,
+    3.1964912280701756,
+    11.952542372881355,
+    0.5506993006993007,
+    0.645
+   ]
+  },
+  "Path limits alone": {
+   "false_fails": 0,
+   "thresholds": [
+    0.4,
+    0.4,
+    0.4,
+    0.4,
+    0.4,
+    0.4,
+    18.0,
+    0.4,
+    1.0,
+    1.2,
+    0.2,
+    1.8,
+    0.9,
+    1.0,
+    0.4,
+    1.8,
+    1.2
+   ],
+   "earlier": [
+    "encoder_offset_joint_2",
+    "encoder_offset_joint_4",
+    "encoder_offset_joint_5",
+    "encoder_offset_joint_6",
+    "thermal_expansion",
+    "link_length"
+   ],
+   "days_at_primary_size": [
+    157.375,
+    156.21,
+    177.475,
+    175.8,
+    170.46333333333334,
+    175.22,
+    172.45,
+    167.37666666666667,
+    1.4743150684931507,
+    2.356896551724138,
+    147.74333333333334,
+    4.980902777777778,
+    9.586666666666666,
+    3.1964912280701756,
+    11.952542372881355,
+    0.5506993006993007,
+    0.645
+   ]
+  },
+  "Action levels": {
+   "false_fails": 2,
+   "thresholds": [
+    0.4,
+    0.4,
+    0.4,
+    0.4,
+    0.4,
+    0.4,
+    18.0,
+    0.4,
+    0.6,
+    0.8,
+    0.2,
+    1.5,
+    0.9,
+    1.0,
+    0.4,
+    1.0,
+    0.8
+   ],
+   "earlier": [
+    "encoder_offset_joint_2",
+    "encoder_offset_joint_4",
+    "encoder_offset_joint_5",
+    "encoder_offset_joint_6",
+    "thermal_expansion",
+    "link_length",
+    "tool_offset",
+    "tool_tilt",
+    "imager_shift_one",
+    "registration_noise",
+    "registration_bias"
+   ],
+   "days_at_primary_size": [
+    33.89333333333333,
+    11.468333333333334,
+    174.74166666666667,
+    71.92,
+    2.32,
+    1.7133333333333334,
+    73.69166666666666,
+    36.94833333333333,
+    0.5,
+    0.5,
+    64.73666666666666,
+    0.9982817869415808,
+    0.5,
+    0.8512110726643599,
+    2.9328859060402683,
+    0.5,
+    0.5
+   ]
+  }
+ },
+ "daily_check": {
+  "limit_mm": 0.5,
+  "largest_reading_mm": 0.41633526677424165,
+  "p95_reading_mm": 0.3001767783828869,
+  "p95_fitted_mm": 0.29881103968696954,
+  "fitted_per_check": 6.906873340526482e-05,
+  "fitted_per_year": 0.02521008769292166
+ },
+ "test_order": [
+  "ball_target",
+  "end_to_end",
+  "laser_coincidence",
+  "path_verification",
+  "delivery_qa",
+  "imager_alignment"
+ ],
+ "faults": [
+  {
+   "key": "encoder_offset_joint_1",
+   "label": "encoder offset, joint 1",
+   "unit": "mrad",
+   "sizes": [
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0,
+    1.2,
+    1.4,
+    1.6,
+    1.8,
+    2.0
+   ],
+   "range_quote": null,
+   "smallest": {
+    "size": 0.4,
+    "share_failing": {
+     "ball_target": 0.0,
+     "end_to_end": 0.15,
+     "laser_coincidence": 0.0,
+     "path_verification": 0.9666666666666667,
+     "delivery_qa": 0.0,
+     "imager_alignment": 0.0
+    },
+    "detected_by": [
+     "path_verification"
+    ]
+   },
+   "thresholds": {
+    "suite": {
+     "detected": 0.4,
+     "not_detected": 0.2,
+     "at_detected": {
+      "count": 290,
+      "share": 0.9666666666666667,
+      "wilson": [
+       0.9397381741959452,
+       0.9817950526611452
+      ]
+     },
+     "at_not_detected": {
+      "count": 24,
+      "share": 0.08,
+      "wilson": [
+       0.054346855395144764,
+       0.11627324043347391
+      ]
+     },
+     "resolved": false,
+     "stays_detected": true
+    },
+    "tests": {
+     "ball_target": {
+      "detected": 1.0,
+      "not_detected": 0.8,
+      "at_detected": {
+       "count": 300,
+       "share": 1.0,
+       "wilson": [
+        0.9873570287754538,
+        1.0
+       ]
+      },
+      "at_not_detected": {
+       "count": 283,
+       "share": 0.9433333333333334,
+       "wilson": [
+        0.9111340419775253,
+        0.9643225235367106
+       ]
+      },
+      "resolved": false,
+      "stays_detected": true
+     },
+     "end_to_end": {
+      "detected": 1.0,
+      "not_detected": 0.8,
+      "at_detected": {
+       "count": 297,
+       "share": 0.99,
+       "wilson": [
+        0.9710165066376601,
+        0.9965933815622847
+       ]
+      },
+      "at_not_detected": {
+       "count": 247,
+       "share": 0.8233333333333334,
+       "wilson": [
+        0.7761675879076233,
+        0.8623232907005036
+       ]
+      },
+      "resolved": true,
+      "stays_detected": true
+     },
+     "laser_coincidence": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     },
+     "path_verification": {
+      "detected": 0.4,
+      "not_detected": 0.2,
+      "at_detected": {
+       "count": 290,
+       "share": 0.9666666666666667,
+       "wilson": [
+        0.9397381741959452,
+        0.9817950526611452
+       ]
+      },
+      "at_not_detected": {
+       "count": 18,
+       "share": 0.06,
+       "wilson": [
+        0.038286369524692054,
+        0.09283944515290843
+       ]
+      },
+      "resolved": false,
+      "stays_detected": true
+     },
+     "delivery_qa": {
+      "detected": null,
+      "largest": {
+       "count": 265,
+       "share": 0.8833333333333333,
+       "wilson": [
+        0.8420668566758442,
+        0.9149068653853369
+       ]
+      }
+     },
+     "imager_alignment": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     }
+    },
+    "suite_without": {
+     "ball_target": 0.4,
+     "end_to_end": 0.4,
+     "laser_coincidence": 0.4,
+     "path_verification": 0.8,
+     "delivery_qa": 0.4,
+     "imager_alignment": 0.4
+    }
+   }
+  },
+  {
+   "key": "encoder_offset_joint_2",
+   "label": "encoder offset, joint 2",
+   "unit": "mrad",
+   "sizes": [
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0,
+    1.2,
+    1.4,
+    1.6,
+    1.8,
+    2.0
+   ],
+   "range_quote": null,
+   "smallest": {
+    "size": 0.6,
+    "share_failing": {
+     "ball_target": 0.0033333333333333335,
+     "end_to_end": 0.15333333333333332,
+     "laser_coincidence": 0.0,
+     "path_verification": 1.0,
+     "delivery_qa": 0.0,
+     "imager_alignment": 0.0
+    },
+    "detected_by": [
+     "path_verification"
+    ]
+   },
+   "thresholds": {
+    "suite": {
+     "detected": 0.6,
+     "not_detected": 0.4,
+     "at_detected": {
+      "count": 300,
+      "share": 1.0,
+      "wilson": [
+       0.9873570287754538,
+       1.0
+      ]
+     },
+     "at_not_detected": {
+      "count": 216,
+      "share": 0.72,
+      "wilson": [
+       0.666656114789153,
+       0.7677809778720466
+      ]
+     },
+     "resolved": true,
+     "stays_detected": true
+    },
+    "tests": {
+     "ball_target": {
+      "detected": 1.2,
+      "not_detected": 1.0,
+      "at_detected": {
+       "count": 299,
+       "share": 0.9966666666666667,
+       "wilson": [
+        0.9813633063054688,
+        0.9994113422781488
+       ]
+      },
+      "at_not_detected": {
+       "count": 269,
+       "share": 0.8966666666666666,
+       "wilson": [
+        0.8570598275670679,
+        0.9262434152614588
+       ]
+      },
+      "resolved": true,
+      "stays_detected": true
+     },
+     "end_to_end": {
+      "detected": 1.4,
+      "not_detected": 1.2,
+      "at_detected": {
+       "count": 296,
+       "share": 0.9866666666666667,
+       "wilson": [
+        0.9662244697474675,
+        0.9948030382606411
+       ]
+      },
+      "at_not_detected": {
+       "count": 279,
+       "share": 0.93,
+       "wilson": [
+        0.8953639895740667,
+        0.9537630551728237
+       ]
+      },
+      "resolved": false,
+      "stays_detected": true
+     },
+     "laser_coincidence": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     },
+     "path_verification": {
+      "detected": 0.6,
+      "not_detected": 0.4,
+      "at_detected": {
+       "count": 300,
+       "share": 1.0,
+       "wilson": [
+        0.9873570287754538,
+        1.0
+       ]
+      },
+      "at_not_detected": {
+       "count": 214,
+       "share": 0.7133333333333334,
+       "wilson": [
+        0.6597183711272249,
+        0.7615539611503023
+       ]
+      },
+      "resolved": true,
+      "stays_detected": true
+     },
+     "delivery_qa": {
+      "detected": null,
+      "largest": {
+       "count": 94,
+       "share": 0.31333333333333335,
+       "wilson": [
+        0.2634843975598553,
+        0.36790231169730847
+       ]
+      }
+     },
+     "imager_alignment": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     }
+    },
+    "suite_without": {
+     "ball_target": 0.6,
+     "end_to_end": 0.6,
+     "laser_coincidence": 0.6,
+     "path_verification": 1.0,
+     "delivery_qa": 0.6,
+     "imager_alignment": 0.6
+    }
+   }
+  },
+  {
+   "key": "encoder_offset_joint_3",
+   "label": "encoder offset, joint 3",
+   "unit": "mrad",
+   "sizes": [
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0,
+    1.2,
+    1.4,
+    1.6,
+    1.8,
+    2.0
+   ],
+   "range_quote": null,
+   "smallest": {
+    "size": 0.4,
+    "share_failing": {
+     "ball_target": 0.0,
+     "end_to_end": 0.03,
+     "laser_coincidence": 0.0,
+     "path_verification": 1.0,
+     "delivery_qa": 0.0,
+     "imager_alignment": 0.0
+    },
+    "detected_by": [
+     "path_verification"
+    ]
+   },
+   "thresholds": {
+    "suite": {
+     "detected": 0.4,
+     "not_detected": 0.2,
+     "at_detected": {
+      "count": 300,
+      "share": 1.0,
+      "wilson": [
+       0.9873570287754538,
+       1.0
+      ]
+     },
+     "at_not_detected": {
+      "count": 89,
+      "share": 0.2966666666666667,
+      "wilson": [
+       0.24781139053784687,
+       0.35066341776013515
+      ]
+     },
+     "resolved": true,
+     "stays_detected": true
+    },
+    "tests": {
+     "ball_target": {
+      "detected": null,
+      "largest": {
+       "count": 7,
+       "share": 0.023333333333333334,
+       "wilson": [
+        0.011347660299125234,
+        0.04737197226827532
+       ]
+      }
+     },
+     "end_to_end": {
+      "detected": 1.6,
+      "not_detected": 1.4,
+      "at_detected": {
+       "count": 289,
+       "share": 0.9633333333333334,
+       "wilson": [
+        0.9355461518281071,
+        0.979404694837147
+       ]
+      },
+      "at_not_detected": {
+       "count": 265,
+       "share": 0.8833333333333333,
+       "wilson": [
+        0.8420668566758442,
+        0.9149068653853369
+       ]
+      },
+      "resolved": false,
+      "stays_detected": true
+     },
+     "laser_coincidence": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     },
+     "path_verification": {
+      "detected": 0.4,
+      "not_detected": 0.2,
+      "at_detected": {
+       "count": 300,
+       "share": 1.0,
+       "wilson": [
+        0.9873570287754538,
+        1.0
+       ]
+      },
+      "at_not_detected": {
+       "count": 89,
+       "share": 0.2966666666666667,
+       "wilson": [
+        0.24781139053784687,
+        0.35066341776013515
+       ]
+      },
+      "resolved": true,
+      "stays_detected": true
+     },
+     "delivery_qa": {
+      "detected": null,
+      "largest": {
+       "count": 9,
+       "share": 0.03,
+       "wilson": [
+        0.01586185380943231,
+        0.05602253914164096
+       ]
+      }
+     },
+     "imager_alignment": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     }
+    },
+    "suite_without": {
+     "ball_target": 0.4,
+     "end_to_end": 0.4,
+     "laser_coincidence": 0.4,
+     "path_verification": 1.6,
+     "delivery_qa": 0.4,
+     "imager_alignment": 0.4
+    }
+   }
+  },
+  {
+   "key": "encoder_offset_joint_4",
+   "label": "encoder offset, joint 4",
+   "unit": "mrad",
+   "sizes": [
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0,
+    1.2,
+    1.4,
+    1.6,
+    1.8,
+    2.0
+   ],
+   "range_quote": null,
+   "smallest": {
+    "size": 0.6,
+    "share_failing": {
+     "ball_target": 0.0,
+     "end_to_end": 0.04,
+     "laser_coincidence": 0.0,
+     "path_verification": 1.0,
+     "delivery_qa": 0.0,
+     "imager_alignment": 0.0
+    },
+    "detected_by": [
+     "path_verification"
+    ]
+   },
+   "thresholds": {
+    "suite": {
+     "detected": 0.6,
+     "not_detected": 0.4,
+     "at_detected": {
+      "count": 300,
+      "share": 1.0,
+      "wilson": [
+       0.9873570287754538,
+       1.0
+      ]
+     },
+     "at_not_detected": {
+      "count": 199,
+      "share": 0.6633333333333333,
+      "wilson": [
+       0.6080919973085686,
+       0.7144446320914131
+      ]
+     },
+     "resolved": true,
+     "stays_detected": true
+    },
+    "tests": {
+     "ball_target": {
+      "detected": 1.4,
+      "not_detected": 1.2,
+      "at_detected": {
+       "count": 298,
+       "share": 0.9933333333333333,
+       "wilson": [
+        0.9760224167496929,
+        0.998169851642088
+       ]
+      },
+      "at_not_detected": {
+       "count": 241,
+       "share": 0.8033333333333333,
+       "wilson": [
+        0.7546412316550143,
+        0.8443553658020945
+       ]
+      },
+      "resolved": true,
+      "stays_detected": true
+     },
+     "end_to_end": {
+      "detected": 2.0,
+      "not_detected": 1.8,
+      "at_detected": {
+       "count": 295,
+       "share": 0.9833333333333333,
+       "wilson": [
+        0.9615846051669054,
+        0.9928605226493666
+       ]
+      },
+      "at_not_detected": {
+       "count": 278,
+       "share": 0.9266666666666666,
+       "wilson": [
+        0.8914686583942826,
+        0.9510760061607713
+       ]
+      },
+      "resolved": false,
+      "stays_detected": true
+     },
+     "laser_coincidence": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     },
+     "path_verification": {
+      "detected": 0.6,
+      "not_detected": 0.4,
+      "at_detected": {
+       "count": 300,
+       "share": 1.0,
+       "wilson": [
+        0.9873570287754538,
+        1.0
+       ]
+      },
+      "at_not_detected": {
+       "count": 199,
+       "share": 0.6633333333333333,
+       "wilson": [
+        0.6080919973085686,
+        0.7144446320914131
+       ]
+      },
+      "resolved": true,
+      "stays_detected": true
+     },
+     "delivery_qa": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     },
+     "imager_alignment": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     }
+    },
+    "suite_without": {
+     "ball_target": 0.6,
+     "end_to_end": 0.6,
+     "laser_coincidence": 0.6,
+     "path_verification": 1.4,
+     "delivery_qa": 0.6,
+     "imager_alignment": 0.6
+    }
+   }
+  },
+  {
+   "key": "encoder_offset_joint_5",
+   "label": "encoder offset, joint 5",
+   "unit": "mrad",
+   "sizes": [
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0,
+    1.2,
+    1.4,
+    1.6,
+    1.8,
+    2.0
+   ],
+   "range_quote": null,
+   "smallest": {
+    "size": 0.6,
+    "share_failing": {
+     "ball_target": 0.06,
+     "end_to_end": 0.006666666666666667,
+     "laser_coincidence": 0.0,
+     "path_verification": 1.0,
+     "delivery_qa": 0.0,
+     "imager_alignment": 0.0
+    },
+    "detected_by": [
+     "path_verification"
+    ]
+   },
+   "thresholds": {
+    "suite": {
+     "detected": 0.6,
+     "not_detected": 0.4,
+     "at_detected": {
+      "count": 300,
+      "share": 1.0,
+      "wilson": [
+       0.9873570287754538,
+       1.0
+      ]
+     },
+     "at_not_detected": {
+      "count": 202,
+      "share": 0.6733333333333333,
+      "wilson": [
+       0.6183622089237593,
+       0.7239215610517313
+      ]
+     },
+     "resolved": true,
+     "stays_detected": true
+    },
+    "tests": {
+     "ball_target": {
+      "detected": 1.0,
+      "not_detected": 0.8,
+      "at_detected": {
+       "count": 299,
+       "share": 0.9966666666666667,
+       "wilson": [
+        0.9813633063054688,
+        0.9994113422781488
+       ]
+      },
+      "at_not_detected": {
+       "count": 198,
+       "share": 0.66,
+       "wilson": [
+        0.604674453304638,
+        0.7112797959035073
+       ]
+      },
+      "resolved": true,
+      "stays_detected": true
+     },
+     "end_to_end": {
+      "detected": null,
+      "largest": {
+       "count": 83,
+       "share": 0.27666666666666667,
+       "wilson": [
+        0.22911058318108624,
+        0.32986994396587765
+       ]
+      }
+     },
+     "laser_coincidence": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     },
+     "path_verification": {
+      "detected": 0.6,
+      "not_detected": 0.4,
+      "at_detected": {
+       "count": 300,
+       "share": 1.0,
+       "wilson": [
+        0.9873570287754538,
+        1.0
+       ]
+      },
+      "at_not_detected": {
+       "count": 202,
+       "share": 0.6733333333333333,
+       "wilson": [
+        0.6183622089237593,
+        0.7239215610517313
+       ]
+      },
+      "resolved": true,
+      "stays_detected": true
+     },
+     "delivery_qa": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     },
+     "imager_alignment": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     }
+    },
+    "suite_without": {
+     "ball_target": 0.6,
+     "end_to_end": 0.6,
+     "laser_coincidence": 0.6,
+     "path_verification": 1.0,
+     "delivery_qa": 0.6,
+     "imager_alignment": 0.6
+    }
+   }
+  },
+  {
+   "key": "encoder_offset_joint_6",
+   "label": "encoder offset, joint 6",
+   "unit": "mrad",
+   "sizes": [
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0,
+    1.2,
+    1.4,
+    1.6,
+    1.8,
+    2.0
+   ],
+   "range_quote": null,
+   "smallest": {
+    "size": 0.6,
+    "share_failing": {
+     "ball_target": 0.04,
+     "end_to_end": 0.0,
+     "laser_coincidence": 0.0,
+     "path_verification": 1.0,
+     "delivery_qa": 0.0,
+     "imager_alignment": 0.0
+    },
+    "detected_by": [
+     "path_verification"
+    ]
+   },
+   "thresholds": {
+    "suite": {
+     "detected": 0.6,
+     "not_detected": 0.4,
+     "at_detected": {
+      "count": 300,
+      "share": 1.0,
+      "wilson": [
+       0.9873570287754538,
+       1.0
+      ]
+     },
+     "at_not_detected": {
+      "count": 238,
+      "share": 0.7933333333333333,
+      "wilson": [
+       0.743944983244025,
+       0.8353044736375745
+      ]
+     },
+     "resolved": true,
+     "stays_detected": true
+    },
+    "tests": {
+     "ball_target": {
+      "detected": 1.0,
+      "not_detected": 0.8,
+      "at_detected": {
+       "count": 299,
+       "share": 0.9966666666666667,
+       "wilson": [
+        0.9813633063054688,
+        0.9994113422781488
+       ]
+      },
+      "at_not_detected": {
+       "count": 181,
+       "share": 0.6033333333333334,
+       "wilson": [
+        0.5470046178899679,
+        0.6570491680569592
+       ]
+      },
+      "resolved": true,
+      "stays_detected": true
+     },
+     "end_to_end": {
+      "detected": null,
+      "largest": {
+       "count": 14,
+       "share": 0.04666666666666667,
+       "wilson": [
+        0.027998933682334012,
+        0.07679736022792105
+       ]
+      }
+     },
+     "laser_coincidence": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     },
+     "path_verification": {
+      "detected": 0.6,
+      "not_detected": 0.4,
+      "at_detected": {
+       "count": 300,
+       "share": 1.0,
+       "wilson": [
+        0.9873570287754538,
+        1.0
+       ]
+      },
+      "at_not_detected": {
+       "count": 238,
+       "share": 0.7933333333333333,
+       "wilson": [
+        0.743944983244025,
+        0.8353044736375745
+       ]
+      },
+      "resolved": true,
+      "stays_detected": true
+     },
+     "delivery_qa": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     },
+     "imager_alignment": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     }
+    },
+    "suite_without": {
+     "ball_target": 0.6,
+     "end_to_end": 0.6,
+     "laser_coincidence": 0.6,
+     "path_verification": 1.0,
+     "delivery_qa": 0.6,
+     "imager_alignment": 0.6
+    }
+   }
+  },
+  {
+   "key": "thermal_expansion",
+   "label": "thermal growth of the links",
+   "unit": "K",
+   "sizes": [
+    3.0,
+    6.0,
+    9.0,
+    12.0,
+    15.0,
+    18.0,
+    21.0,
+    24.0,
+    27.0,
+    30.0
+   ],
+   "range_quote": "A rise of 10 K moves the beams of this arm by about 0.24 mm, which no test of the suite fails; the range is widened to 30 K (about 0.73 mm at the worst node) so that its end is detected by the path verification.",
+   "smallest": {
+    "size": 21.0,
+    "share_failing": {
+     "ball_target": 0.0,
+     "end_to_end": 0.06,
+     "laser_coincidence": 0.0,
+     "path_verification": 0.9533333333333334,
+     "delivery_qa": 0.0,
+     "imager_alignment": 0.0
+    },
+    "detected_by": [
+     "path_verification"
+    ]
+   },
+   "thresholds": {
+    "suite": {
+     "detected": 21.0,
+     "not_detected": 18.0,
+     "at_detected": {
+      "count": 286,
+      "share": 0.9533333333333334,
+      "wilson": [
+       0.923202639772079,
+       0.9720010663176659
+      ]
+     },
+     "at_not_detected": {
+      "count": 173,
+      "share": 0.5766666666666667,
+      "wilson": [
+       0.5201332672229635,
+       0.6312614771892728
+      ]
+     },
+     "resolved": false,
+     "stays_detected": true
+    },
+    "tests": {
+     "ball_target": {
+      "detected": null,
+      "largest": {
+       "count": 4,
+       "share": 0.013333333333333334,
+       "wilson": [
+        0.005196961739358857,
+        0.03377553025253262
+       ]
+      }
+     },
+     "end_to_end": {
+      "detected": null,
+      "largest": {
+       "count": 63,
+       "share": 0.21,
+       "wilson": [
+        0.1677218007333024,
+        0.25961112257693425
+       ]
+      }
+     },
+     "laser_coincidence": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     },
+     "path_verification": {
+      "detected": 21.0,
+      "not_detected": 18.0,
+      "at_detected": {
+       "count": 286,
+       "share": 0.9533333333333334,
+       "wilson": [
+        0.923202639772079,
+        0.9720010663176659
+       ]
+      },
+      "at_not_detected": {
+       "count": 170,
+       "share": 0.5666666666666667,
+       "wilson": [
+        0.5100989219821965,
+        0.6215486818545306
+       ]
+      },
+      "resolved": false,
+      "stays_detected": true
+     },
+     "delivery_qa": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     },
+     "imager_alignment": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     }
+    },
+    "suite_without": {
+     "ball_target": 21.0,
+     "end_to_end": 21.0,
+     "laser_coincidence": 21.0,
+     "path_verification": null,
+     "delivery_qa": 21.0,
+     "imager_alignment": 21.0
+    }
+   }
+  },
+  {
+   "key": "link_length",
+   "label": "length change of one link",
+   "unit": "mm",
+   "sizes": [
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0,
+    1.2,
+    1.4,
+    1.6,
+    1.8,
+    2.0
+   ],
+   "range_quote": null,
+   "smallest": {
+    "size": 0.6,
+    "share_failing": {
+     "ball_target": 0.0033333333333333335,
+     "end_to_end": 0.08666666666666667,
+     "laser_coincidence": 0.0,
+     "path_verification": 1.0,
+     "delivery_qa": 0.0,
+     "imager_alignment": 0.0
+    },
+    "detected_by": [
+     "path_verification"
+    ]
+   },
+   "thresholds": {
+    "suite": {
+     "detected": 0.6,
+     "not_detected": 0.4,
+     "at_detected": {
+      "count": 300,
+      "share": 1.0,
+      "wilson": [
+       0.9873570287754538,
+       1.0
+      ]
+     },
+     "at_not_detected": {
+      "count": 162,
+      "share": 0.54,
+      "wilson": [
+       0.4834517097991302,
+       0.5955368525029061
+      ]
+     },
+     "resolved": true,
+     "stays_detected": true
+    },
+    "tests": {
+     "ball_target": {
+      "detected": 1.8,
+      "not_detected": 1.6,
+      "at_detected": {
+       "count": 296,
+       "share": 0.9866666666666667,
+       "wilson": [
+        0.9662244697474675,
+        0.9948030382606411
+       ]
+      },
+      "at_not_detected": {
+       "count": 279,
+       "share": 0.93,
+       "wilson": [
+        0.8953639895740667,
+        0.9537630551728237
+       ]
+      },
+      "resolved": false,
+      "stays_detected": true
+     },
+     "end_to_end": {
+      "detected": 1.8,
+      "not_detected": 1.6,
+      "at_detected": {
+       "count": 294,
+       "share": 0.98,
+       "wilson": [
+        0.9570603791821394,
+        0.9908023684422963
+       ]
+      },
+      "at_not_detected": {
+       "count": 282,
+       "share": 0.94,
+       "wilson": [
+        0.9071605548470915,
+        0.9617136304753079
+       ]
+      },
+      "resolved": false,
+      "stays_detected": true
+     },
+     "laser_coincidence": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     },
+     "path_verification": {
+      "detected": 0.6,
+      "not_detected": 0.4,
+      "at_detected": {
+       "count": 300,
+       "share": 1.0,
+       "wilson": [
+        0.9873570287754538,
+        1.0
+       ]
+      },
+      "at_not_detected": {
+       "count": 159,
+       "share": 0.53,
+       "wilson": [
+        0.4735002333859323,
+        0.5857411883405951
+       ]
+      },
+      "resolved": true,
+      "stays_detected": true
+     },
+     "delivery_qa": {
+      "detected": null,
+      "largest": {
+       "count": 22,
+       "share": 0.07333333333333333,
+       "wilson": [
+        0.04892399383922859,
+        0.10853134160571733
+       ]
+      }
+     },
+     "imager_alignment": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     }
+    },
+    "suite_without": {
+     "ball_target": 0.6,
+     "end_to_end": 0.6,
+     "laser_coincidence": 0.6,
+     "path_verification": 1.4,
+     "delivery_qa": 0.6,
+     "imager_alignment": 0.6
+    }
+   }
+  },
+  {
+   "key": "tool_offset",
+   "label": "tool offset",
+   "unit": "mm",
+   "sizes": [
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0,
+    1.2,
+    1.4,
+    1.6,
+    1.8,
+    2.0
+   ],
+   "range_quote": null,
+   "smallest": {
+    "size": 1.0,
+    "share_failing": {
+     "ball_target": 0.95,
+     "end_to_end": 0.18333333333333332,
+     "laser_coincidence": 0.5333333333333333,
+     "path_verification": 0.0,
+     "delivery_qa": 0.0,
+     "imager_alignment": 0.0
+    },
+    "detected_by": [
+     "ball_target"
+    ]
+   },
+   "thresholds": {
+    "suite": {
+     "detected": 1.0,
+     "not_detected": 0.8,
+     "at_detected": {
+      "count": 292,
+      "share": 0.9733333333333334,
+      "wilson": [
+       0.9482710570494102,
+       0.9864269301913529
+      ]
+     },
+     "at_not_detected": {
+      "count": 179,
+      "share": 0.5966666666666667,
+      "wilson": [
+       0.540271195643406,
+       0.6506178299198485
+      ]
+     },
+     "resolved": false,
+     "stays_detected": true
+    },
+    "tests": {
+     "ball_target": {
+      "detected": 1.0,
+      "not_detected": 0.8,
+      "at_detected": {
+       "count": 285,
+       "share": 0.95,
+       "wilson": [
+        0.9191529665272558,
+        0.9694683593706526
+       ]
+      },
+      "at_not_detected": {
+       "count": 159,
+       "share": 0.53,
+       "wilson": [
+        0.4735002333859323,
+        0.5857411883405951
+       ]
+      },
+      "resolved": false,
+      "stays_detected": true
+     },
+     "end_to_end": {
+      "detected": null,
+      "largest": {
+       "count": 204,
+       "share": 0.68,
+       "wilson": [
+        0.6252238889196531,
+        0.7302246414395104
+       ]
+      }
+     },
+     "laser_coincidence": {
+      "detected": 1.2,
+      "not_detected": 1.0,
+      "at_detected": {
+       "count": 285,
+       "share": 0.95,
+       "wilson": [
+        0.9191529665272558,
+        0.9694683593706526
+       ]
+      },
+      "at_not_detected": {
+       "count": 160,
+       "share": 0.5333333333333333,
+       "wilson": [
+        0.4768149075854061,
+        0.5890088943329576
+       ]
+      },
+      "resolved": false,
+      "stays_detected": true
+     },
+     "path_verification": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     },
+     "delivery_qa": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     },
+     "imager_alignment": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     }
+    },
+    "suite_without": {
+     "ball_target": 1.2,
+     "end_to_end": 1.0,
+     "laser_coincidence": 1.0,
+     "path_verification": 1.0,
+     "delivery_qa": 1.0,
+     "imager_alignment": 1.0
+    }
+   }
+  },
+  {
+   "key": "tool_tilt",
+   "label": "tool tilt",
+   "unit": "mrad",
+   "sizes": [
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0,
+    1.2,
+    1.4,
+    1.6,
+    1.8,
+    2.0
+   ],
+   "range_quote": null,
+   "smallest": {
+    "size": 1.2,
+    "share_failing": {
+     "ball_target": 0.92,
+     "end_to_end": 0.13333333333333333,
+     "laser_coincidence": 0.44,
+     "path_verification": 0.0,
+     "delivery_qa": 0.0,
+     "imager_alignment": 0.0
+    },
+    "detected_by": []
+   },
+   "thresholds": {
+    "suite": {
+     "detected": 1.2,
+     "not_detected": 1.0,
+     "at_detected": {
+      "count": 290,
+      "share": 0.9666666666666667,
+      "wilson": [
+       0.9397381741959452,
+       0.9817950526611452
+      ]
+     },
+     "at_not_detected": {
+      "count": 190,
+      "share": 0.6333333333333333,
+      "wilson": [
+       0.5774367141816825,
+       0.6858584934917717
+      ]
+     },
+     "resolved": false,
+     "stays_detected": true
+    },
+    "tests": {
+     "ball_target": {
+      "detected": 1.4,
+      "not_detected": 1.2,
+      "at_detected": {
+       "count": 300,
+       "share": 1.0,
+       "wilson": [
+        0.9873570287754538,
+        1.0
+       ]
+      },
+      "at_not_detected": {
+       "count": 276,
+       "share": 0.92,
+       "wilson": [
+        0.8837267595665261,
+        0.9456531446048553
+       ]
+      },
+      "resolved": true,
+      "stays_detected": true
+     },
+     "end_to_end": {
+      "detected": null,
+      "largest": {
+       "count": 154,
+       "share": 0.5133333333333333,
+       "wilson": [
+        0.4569640167618392,
+        0.5693655040055061
+       ]
+      }
+     },
+     "laser_coincidence": {
+      "detected": 1.6,
+      "not_detected": 1.4,
+      "at_detected": {
+       "count": 297,
+       "share": 0.99,
+       "wilson": [
+        0.9710165066376601,
+        0.9965933815622847
+       ]
+      },
+      "at_not_detected": {
+       "count": 243,
+       "share": 0.81,
+       "wilson": [
+        0.7617962081751881,
+        0.8503651496655933
+       ]
+      },
+      "resolved": true,
+      "stays_detected": true
+     },
+     "path_verification": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     },
+     "delivery_qa": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     },
+     "imager_alignment": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     }
+    },
+    "suite_without": {
+     "ball_target": 1.6,
+     "end_to_end": 1.2,
+     "laser_coincidence": 1.4,
+     "path_verification": 1.2,
+     "delivery_qa": 1.2,
+     "imager_alignment": 1.2
+    }
+   }
+  },
+  {
+   "key": "stale_calibration",
+   "label": "stale path calibration",
+   "unit": "fraction",
+   "sizes": [
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0
+   ],
+   "range_quote": "m = 1 is a calibration that corrects nothing.",
+   "smallest": {
+    "size": 0.2,
+    "share_failing": {
+     "ball_target": 0.08666666666666667,
+     "end_to_end": 0.14,
+     "laser_coincidence": 0.0,
+     "path_verification": 0.9933333333333333,
+     "delivery_qa": 0.0,
+     "imager_alignment": 0.0
+    },
+    "detected_by": [
+     "path_verification"
+    ]
+   },
+   "thresholds": {
+    "suite": {
+     "detected": 0.2,
+     "not_detected": 0.1,
+     "at_detected": {
+      "count": 298,
+      "share": 0.9933333333333333,
+      "wilson": [
+       0.9760224167496929,
+       0.998169851642088
+      ]
+     },
+     "at_not_detected": {
+      "count": 161,
+      "share": 0.5366666666666666,
+      "wilson": [
+       0.4801320652390865,
+       0.5922741168711132
+      ]
+     },
+     "resolved": true,
+     "stays_detected": true
+    },
+    "tests": {
+     "ball_target": {
+      "detected": null,
+      "largest": {
+       "count": 284,
+       "share": 0.9466666666666667,
+       "wilson": [
+        0.9151308582251686,
+        0.9669080874809034
+       ]
+      }
+     },
+     "end_to_end": {
+      "detected": 1.0,
+      "not_detected": 0.9,
+      "at_detected": {
+       "count": 287,
+       "share": 0.9566666666666667,
+       "wilson": [
+        0.9272825343659885,
+        0.9745035519155927
+       ]
+      },
+      "at_not_detected": {
+       "count": 280,
+       "share": 0.9333333333333333,
+       "wilson": [
+        0.899276940483885,
+        0.9564324844548417
+       ]
+      },
+      "resolved": false,
+      "stays_detected": true
+     },
+     "laser_coincidence": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     },
+     "path_verification": {
+      "detected": 0.2,
+      "not_detected": 0.1,
+      "at_detected": {
+       "count": 298,
+       "share": 0.9933333333333333,
+       "wilson": [
+        0.9760224167496929,
+        0.998169851642088
+       ]
+      },
+      "at_not_detected": {
+       "count": 161,
+       "share": 0.5366666666666666,
+       "wilson": [
+        0.4801320652390865,
+        0.5922741168711132
+       ]
+      },
+      "resolved": true,
+      "stays_detected": true
+     },
+     "delivery_qa": {
+      "detected": null,
+      "largest": {
+       "count": 146,
+       "share": 0.4866666666666667,
+       "wilson": [
+        0.43063449599449377,
+        0.5430359832381607
+       ]
+      }
+     },
+     "imager_alignment": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     }
+    },
+    "suite_without": {
+     "ball_target": 0.2,
+     "end_to_end": 0.2,
+     "laser_coincidence": 0.2,
+     "path_verification": 0.7,
+     "delivery_qa": 0.2,
+     "imager_alignment": 0.2
+    }
+   }
+  },
+  {
+   "key": "imager_shift_one",
+   "label": "shift of one imager",
+   "unit": "mm",
+   "sizes": [
+    0.3,
+    0.6,
+    0.9,
+    1.2,
+    1.5,
+    1.8,
+    2.1,
+    2.4,
+    2.7,
+    3.0
+   ],
+   "range_quote": null,
+   "smallest": {
+    "size": 1.8,
+    "share_failing": {
+     "ball_target": 0.6633333333333333,
+     "end_to_end": 0.7033333333333334,
+     "laser_coincidence": 0.0,
+     "path_verification": 0.0,
+     "delivery_qa": 0.0,
+     "imager_alignment": 0.9566666666666667
+    },
+    "detected_by": [
+     "imager_alignment"
+    ]
+   },
+   "thresholds": {
+    "suite": {
+     "detected": 1.8,
+     "not_detected": 1.5,
+     "at_detected": {
+      "count": 288,
+      "share": 0.96,
+      "wilson": [
+       0.9313957879613599,
+       0.9769726785120576
+      ]
+     },
+     "at_not_detected": {
+      "count": 284,
+      "share": 0.9466666666666667,
+      "wilson": [
+       0.9151308582251686,
+       0.9669080874809034
+      ]
+     },
+     "resolved": false,
+     "stays_detected": true
+    },
+    "tests": {
+     "ball_target": {
+      "detected": null,
+      "largest": {
+       "count": 274,
+       "share": 0.9133333333333333,
+       "wilson": [
+        0.8760440413057516,
+        0.9401711024819569
+       ]
+      }
+     },
+     "end_to_end": {
+      "detected": null,
+      "largest": {
+       "count": 272,
+       "share": 0.9066666666666666,
+       "wilson": [
+        0.8684146029829267,
+        0.934635780421109
+       ]
+      }
+     },
+     "laser_coincidence": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     },
+     "path_verification": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     },
+     "delivery_qa": {
+      "detected": null,
+      "largest": {
+       "count": 53,
+       "share": 0.17666666666666667,
+       "wilson": [
+        0.13767670929949632,
+        0.22383241209237675
+       ]
+      }
+     },
+     "imager_alignment": {
+      "detected": 1.8,
+      "not_detected": 1.5,
+      "at_detected": {
+       "count": 287,
+       "share": 0.9566666666666667,
+       "wilson": [
+        0.9272825343659885,
+        0.9745035519155927
+       ]
+      },
+      "at_not_detected": {
+       "count": 284,
+       "share": 0.9466666666666667,
+       "wilson": [
+        0.9151308582251686,
+        0.9669080874809034
+       ]
+      },
+      "resolved": false,
+      "stays_detected": true
+     }
+    },
+    "suite_without": {
+     "ball_target": 1.8,
+     "end_to_end": 1.8,
+     "laser_coincidence": 1.8,
+     "path_verification": 1.8,
+     "delivery_qa": 1.8,
+     "imager_alignment": null
+    }
+   }
+  },
+  {
+   "key": "imager_shift_both",
+   "label": "shift of both imagers",
+   "unit": "mm",
+   "sizes": [
+    0.3,
+    0.6,
+    0.9,
+    1.2,
+    1.5,
+    1.8,
+    2.1,
+    2.4,
+    2.7,
+    3.0
+   ],
+   "range_quote": null,
+   "smallest": {
+    "size": 0.9,
+    "share_failing": {
+     "ball_target": 0.37333333333333335,
+     "end_to_end": 0.53,
+     "laser_coincidence": 0.0,
+     "path_verification": 0.0,
+     "delivery_qa": 0.0,
+     "imager_alignment": 0.99
+    },
+    "detected_by": [
+     "imager_alignment"
+    ]
+   },
+   "thresholds": {
+    "suite": {
+     "detected": 0.9,
+     "not_detected": 0.6,
+     "at_detected": {
+      "count": 300,
+      "share": 1.0,
+      "wilson": [
+       0.9873570287754538,
+       1.0
+      ]
+     },
+     "at_not_detected": {
+      "count": 173,
+      "share": 0.5766666666666667,
+      "wilson": [
+       0.5201332672229635,
+       0.6312614771892728
+      ]
+     },
+     "resolved": true,
+     "stays_detected": true
+    },
+    "tests": {
+     "ball_target": {
+      "detected": 1.2,
+      "not_detected": 0.9,
+      "at_detected": {
+       "count": 296,
+       "share": 0.9866666666666667,
+       "wilson": [
+        0.9662244697474675,
+        0.9948030382606411
+       ]
+      },
+      "at_not_detected": {
+       "count": 112,
+       "share": 0.37333333333333335,
+       "wilson": [
+        0.32052468559554903,
+        0.42934486711466924
+       ]
+      },
+      "resolved": true,
+      "stays_detected": true
+     },
+     "end_to_end": {
+      "detected": 1.5,
+      "not_detected": 1.2,
+      "at_detected": {
+       "count": 297,
+       "share": 0.99,
+       "wilson": [
+        0.9710165066376601,
+        0.9965933815622847
+       ]
+      },
+      "at_not_detected": {
+       "count": 273,
+       "share": 0.91,
+       "wilson": [
+        0.8722229892013517,
+        0.9374097743945206
+       ]
+      },
+      "resolved": true,
+      "stays_detected": true
+     },
+     "laser_coincidence": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     },
+     "path_verification": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     },
+     "delivery_qa": {
+      "detected": null,
+      "largest": {
+       "count": 269,
+       "share": 0.8966666666666666,
+       "wilson": [
+        0.8570598275670679,
+        0.9262434152614588
+       ]
+      }
+     },
+     "imager_alignment": {
+      "detected": 0.9,
+      "not_detected": 0.6,
+      "at_detected": {
+       "count": 297,
+       "share": 0.99,
+       "wilson": [
+        0.9710165066376601,
+        0.9965933815622847
+       ]
+      },
+      "at_not_detected": {
+       "count": 157,
+       "share": 0.5233333333333333,
+       "wilson": [
+        0.466878323217167,
+        0.5791983381256874
+       ]
+      },
+      "resolved": true,
+      "stays_detected": true
+     }
+    },
+    "suite_without": {
+     "ball_target": 0.9,
+     "end_to_end": 0.9,
+     "laser_coincidence": 0.9,
+     "path_verification": 0.9,
+     "delivery_qa": 0.9,
+     "imager_alignment": 1.2
+    }
+   }
+  },
+  {
+   "key": "imager_tilt_one",
+   "label": "tilt of one imager",
+   "unit": "mrad",
+   "sizes": [
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0,
+    1.2,
+    1.4,
+    1.6,
+    1.8,
+    2.0
+   ],
+   "range_quote": null,
+   "smallest": {
+    "size": 1.0,
+    "share_failing": {
+     "ball_target": 0.7733333333333333,
+     "end_to_end": 0.7733333333333333,
+     "laser_coincidence": 0.0,
+     "path_verification": 0.0,
+     "delivery_qa": 0.006666666666666667,
+     "imager_alignment": 0.95
+    },
+    "detected_by": [
+     "imager_alignment"
+    ]
+   },
+   "thresholds": {
+    "suite": {
+     "detected": 1.0,
+     "not_detected": 0.8,
+     "at_detected": {
+      "count": 285,
+      "share": 0.95,
+      "wilson": [
+       0.9191529665272558,
+       0.9694683593706526
+      ]
+     },
+     "at_not_detected": {
+      "count": 278,
+      "share": 0.9266666666666666,
+      "wilson": [
+       0.8914686583942826,
+       0.9510760061607713
+      ]
+     },
+     "resolved": false,
+     "stays_detected": true
+    },
+    "tests": {
+     "ball_target": {
+      "detected": null,
+      "largest": {
+       "count": 282,
+       "share": 0.94,
+       "wilson": [
+        0.9071605548470915,
+        0.9617136304753079
+       ]
+      }
+     },
+     "end_to_end": {
+      "detected": null,
+      "largest": {
+       "count": 284,
+       "share": 0.9466666666666667,
+       "wilson": [
+        0.9151308582251686,
+        0.9669080874809034
+       ]
+      }
+     },
+     "laser_coincidence": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     },
+     "path_verification": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     },
+     "delivery_qa": {
+      "detected": null,
+      "largest": {
+       "count": 137,
+       "share": 0.45666666666666667,
+       "wilson": [
+        0.40120290256178365,
+        0.5132261549443436
+       ]
+      }
+     },
+     "imager_alignment": {
+      "detected": 1.0,
+      "not_detected": 0.8,
+      "at_detected": {
+       "count": 285,
+       "share": 0.95,
+       "wilson": [
+        0.9191529665272558,
+        0.9694683593706526
+       ]
+      },
+      "at_not_detected": {
+       "count": 277,
+       "share": 0.9233333333333333,
+       "wilson": [
+        0.8875898961498251,
+        0.9483723882133924
+       ]
+      },
+      "resolved": false,
+      "stays_detected": true
+     }
+    },
+    "suite_without": {
+     "ball_target": 1.0,
+     "end_to_end": 1.0,
+     "laser_coincidence": 1.0,
+     "path_verification": 1.0,
+     "delivery_qa": 1.0,
+     "imager_alignment": 2.0
+    }
+   }
+  },
+  {
+   "key": "imager_tilt_both",
+   "label": "tilt of both imagers",
+   "unit": "mrad",
+   "sizes": [
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0,
+    1.2,
+    1.4,
+    1.6,
+    1.8,
+    2.0
+   ],
+   "range_quote": null,
+   "smallest": {
+    "size": 0.4,
+    "share_failing": {
+     "ball_target": 0.20666666666666667,
+     "end_to_end": 0.35333333333333333,
+     "laser_coincidence": 0.0,
+     "path_verification": 0.0,
+     "delivery_qa": 0.0,
+     "imager_alignment": 0.98
+    },
+    "detected_by": [
+     "imager_alignment"
+    ]
+   },
+   "thresholds": {
+    "suite": {
+     "detected": 0.4,
+     "not_detected": 0.2,
+     "at_detected": {
+      "count": 295,
+      "share": 0.9833333333333333,
+      "wilson": [
+       0.9615846051669054,
+       0.9928605226493666
+      ]
+     },
+     "at_not_detected": {
+      "count": 46,
+      "share": 0.15333333333333332,
+      "wilson": [
+       0.11696640299091687,
+       0.19846605705810166
+      ]
+     },
+     "resolved": true,
+     "stays_detected": true
+    },
+    "tests": {
+     "ball_target": {
+      "detected": 1.4,
+      "not_detected": 1.2,
+      "at_detected": {
+       "count": 285,
+       "share": 0.95,
+       "wilson": [
+        0.9191529665272558,
+        0.9694683593706526
+       ]
+      },
+      "at_not_detected": {
+       "count": 275,
+       "share": 0.9166666666666666,
+       "wilson": [
+        0.8798783980359391,
+        0.9429191259436057
+       ]
+      },
+      "resolved": false,
+      "stays_detected": true
+     },
+     "end_to_end": {
+      "detected": 1.4,
+      "not_detected": 1.2,
+      "at_detected": {
+       "count": 285,
+       "share": 0.95,
+       "wilson": [
+        0.9191529665272558,
+        0.9694683593706526
+       ]
+      },
+      "at_not_detected": {
+       "count": 275,
+       "share": 0.9166666666666666,
+       "wilson": [
+        0.8798783980359391,
+        0.9429191259436057
+       ]
+      },
+      "resolved": false,
+      "stays_detected": true
+     },
+     "laser_coincidence": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     },
+     "path_verification": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     },
+     "delivery_qa": {
+      "detected": null,
+      "largest": {
+       "count": 210,
+       "share": 0.7,
+       "wilson": [
+        0.6458824752950584,
+        0.749060336215123
+       ]
+      }
+     },
+     "imager_alignment": {
+      "detected": 0.4,
+      "not_detected": 0.2,
+      "at_detected": {
+       "count": 294,
+       "share": 0.98,
+       "wilson": [
+        0.9570603791821394,
+        0.9908023684422963
+       ]
+      },
+      "at_not_detected": {
+       "count": 41,
+       "share": 0.13666666666666666,
+       "wilson": [
+        0.10236514609208625,
+        0.1801554129977505
+       ]
+      },
+      "resolved": true,
+      "stays_detected": true
+     }
+    },
+    "suite_without": {
+     "ball_target": 0.4,
+     "end_to_end": 0.4,
+     "laser_coincidence": 0.4,
+     "path_verification": 0.4,
+     "delivery_qa": 0.4,
+     "imager_alignment": 1.4
+    }
+   }
+  },
+  {
+   "key": "registration_noise",
+   "label": "registration noise",
+   "unit": "mm",
+   "sizes": [
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0,
+    1.2,
+    1.4,
+    1.6,
+    1.8,
+    2.0
+   ],
+   "range_quote": "only the two-beam check on the ball target fails, in most runs and not in all (tests/test_faults.py states the measured rates). The range is not widened to hide this.",
+   "smallest": {
+    "size": 1.8,
+    "share_failing": {
+     "ball_target": 0.95,
+     "end_to_end": 0.03666666666666667,
+     "laser_coincidence": 0.0,
+     "path_verification": 0.0,
+     "delivery_qa": 0.0,
+     "imager_alignment": 0.0
+    },
+    "detected_by": [
+     "ball_target"
+    ]
+   },
+   "thresholds": {
+    "suite": {
+     "detected": 1.8,
+     "not_detected": 1.6,
+     "at_detected": {
+      "count": 286,
+      "share": 0.9533333333333334,
+      "wilson": [
+       0.923202639772079,
+       0.9720010663176659
+      ]
+     },
+     "at_not_detected": {
+      "count": 280,
+      "share": 0.9333333333333333,
+      "wilson": [
+       0.899276940483885,
+       0.9564324844548417
+      ]
+     },
+     "resolved": false,
+     "stays_detected": true
+    },
+    "tests": {
+     "ball_target": {
+      "detected": 1.8,
+      "not_detected": 1.6,
+      "at_detected": {
+       "count": 285,
+       "share": 0.95,
+       "wilson": [
+        0.9191529665272558,
+        0.9694683593706526
+       ]
+      },
+      "at_not_detected": {
+       "count": 279,
+       "share": 0.93,
+       "wilson": [
+        0.8953639895740667,
+        0.9537630551728237
+       ]
+      },
+      "resolved": false,
+      "stays_detected": true
+     },
+     "end_to_end": {
+      "detected": null,
+      "largest": {
+       "count": 11,
+       "share": 0.03666666666666667,
+       "wilson": [
+        0.02059530516285303,
+        0.06445384817189295
+       ]
+      }
+     },
+     "laser_coincidence": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     },
+     "path_verification": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     },
+     "delivery_qa": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     },
+     "imager_alignment": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     }
+    },
+    "suite_without": {
+     "ball_target": null,
+     "end_to_end": 1.8,
+     "laser_coincidence": 1.8,
+     "path_verification": 1.8,
+     "delivery_qa": 1.8,
+     "imager_alignment": 1.8
+    }
+   }
+  },
+  {
+   "key": "registration_bias",
+   "label": "registration bias",
+   "unit": "mm",
+   "sizes": [
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0,
+    1.2,
+    1.4,
+    1.6,
+    1.8,
+    2.0
+   ],
+   "range_quote": null,
+   "smallest": {
+    "size": 1.2,
+    "share_failing": {
+     "ball_target": 0.99,
+     "end_to_end": 0.92,
+     "laser_coincidence": 0.0,
+     "path_verification": 0.0,
+     "delivery_qa": 0.0,
+     "imager_alignment": 0.0
+    },
+    "detected_by": [
+     "ball_target"
+    ]
+   },
+   "thresholds": {
+    "suite": {
+     "detected": 1.2,
+     "not_detected": 1.0,
+     "at_detected": {
+      "count": 300,
+      "share": 1.0,
+      "wilson": [
+       0.9873570287754538,
+       1.0
+      ]
+     },
+     "at_not_detected": {
+      "count": 273,
+      "share": 0.91,
+      "wilson": [
+       0.8722229892013517,
+       0.9374097743945206
+      ]
+     },
+     "resolved": true,
+     "stays_detected": true
+    },
+    "tests": {
+     "ball_target": {
+      "detected": 1.2,
+      "not_detected": 1.0,
+      "at_detected": {
+       "count": 297,
+       "share": 0.99,
+       "wilson": [
+        0.9710165066376601,
+        0.9965933815622847
+       ]
+      },
+      "at_not_detected": {
+       "count": 208,
+       "share": 0.6933333333333334,
+       "wilson": [
+        0.6389838112035251,
+        0.7427942399229839
+       ]
+      },
+      "resolved": true,
+      "stays_detected": true
+     },
+     "end_to_end": {
+      "detected": 1.4,
+      "not_detected": 1.2,
+      "at_detected": {
+       "count": 297,
+       "share": 0.99,
+       "wilson": [
+        0.9710165066376601,
+        0.9965933815622847
+       ]
+      },
+      "at_not_detected": {
+       "count": 276,
+       "share": 0.92,
+       "wilson": [
+        0.8837267595665261,
+        0.9456531446048553
+       ]
+      },
+      "resolved": true,
+      "stays_detected": true
+     },
+     "laser_coincidence": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     },
+     "path_verification": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     },
+     "delivery_qa": {
+      "detected": null,
+      "largest": {
+       "count": 10,
+       "share": 0.03333333333333333,
+       "wilson": [
+        0.01820494733885481,
+        0.06026182580405482
+       ]
+      }
+     },
+     "imager_alignment": {
+      "detected": null,
+      "largest": {
+       "count": 0,
+       "share": 0.0,
+       "wilson": [
+        0.0,
+        0.012642971224546034
+       ]
+      }
+     }
+    },
+    "suite_without": {
+     "ball_target": 1.4,
+     "end_to_end": 1.2,
+     "laser_coincidence": 1.2,
+     "path_verification": 1.2,
+     "delivery_qa": 1.2,
+     "imager_alignment": 1.2
+    }
+   }
+  }
+ ]
+}

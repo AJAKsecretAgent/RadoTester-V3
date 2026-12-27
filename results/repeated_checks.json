@@ -1,0 +1,97 @@
+{
+ "machines": 200,
+ "days": 1000,
+ "months": 60,
+ "TG-135.B": {
+  "daily_limit_mm": 0.95,
+  "false_alarms": 0,
+  "sound_daily_checks": 200000,
+  "false_alarms_per_machine_year": 0.0,
+  "false_alarms_per_machine_year_interval": [
+   0.0,
+   0.0
+  ],
+  "sound_machines_with_a_false_alarm": 0,
+  "sound_monthly_fails": 30,
+  "sound_monthly_checks": 12000,
+  "mean_wait_days": {
+   "encoder_offset_joint_1": 141.0697937796726,
+   "encoder_offset_joint_2": 115.42376293926907,
+   "encoder_offset_joint_3": 171.28485692261836,
+   "encoder_offset_joint_4": 164.602654703975,
+   "encoder_offset_joint_5": 88.53107321045717,
+   "encoder_offset_joint_6": 114.86879102729927,
+   "thermal_expansion": 162.63606015425657,
+   "link_length": 137.3158090649888,
+   "stale_calibration": 119.86538812974237
+  },
+  "share_failing_one_daily_check": {
+   "encoder_offset_joint_1": 0.0014650000000000002,
+   "encoder_offset_joint_2": 0.00611,
+   "encoder_offset_joint_3": 0.0,
+   "encoder_offset_joint_4": 0.00029499999999999996,
+   "encoder_offset_joint_5": 0.03735,
+   "encoder_offset_joint_6": 0.030225,
+   "thermal_expansion": 5e-06,
+   "link_length": 0.009340000000000001,
+   "stale_calibration": 0.077425
+  },
+  "share_failing_one_monthly_check": {
+   "encoder_offset_joint_1": 0.12583333333333335,
+   "encoder_offset_joint_2": 0.16200000000000003,
+   "encoder_offset_joint_3": 0.034166666666666665,
+   "encoder_offset_joint_4": 0.05208333333333333,
+   "encoder_offset_joint_5": 0.009583333333333334,
+   "encoder_offset_joint_6": 0.004583333333333333,
+   "thermal_expansion": 0.06858333333333333,
+   "link_length": 0.08033333333333335,
+   "stale_calibration": 0.12783333333333335
+  }
+ },
+ "daily action level": {
+  "daily_limit_mm": 0.5,
+  "false_alarms": 89,
+  "sound_daily_checks": 200000,
+  "false_alarms_per_machine_year": 0.162425,
+  "false_alarms_per_machine_year_interval": [
+   0.031024999999999997,
+   0.40332499999999993
+  ],
+  "sound_machines_with_a_false_alarm": 15,
+  "sound_monthly_fails": 30,
+  "sound_monthly_checks": 12000,
+  "mean_wait_days": {
+   "encoder_offset_joint_1": 1.2051973847925666,
+   "encoder_offset_joint_2": 0.6020942637456571,
+   "encoder_offset_joint_3": 155.54935566192572,
+   "encoder_offset_joint_4": 2.243360609163474,
+   "encoder_offset_joint_5": 0.5135820035328335,
+   "encoder_offset_joint_6": 0.5108395883107604,
+   "thermal_expansion": 2.487908283419957,
+   "link_length": 7.080263941504874,
+   "stale_calibration": 27.65941294863032
+  },
+  "share_failing_one_daily_check": {
+   "encoder_offset_joint_1": 0.7619399999999998,
+   "encoder_offset_joint_2": 0.928365,
+   "encoder_offset_joint_3": 0.002515,
+   "encoder_offset_joint_4": 0.6174000000000001,
+   "encoder_offset_joint_5": 0.987395,
+   "encoder_offset_joint_6": 0.9917400000000001,
+   "thermal_expansion": 0.594865,
+   "link_length": 0.7610749999999998,
+   "stale_calibration": 0.63024
+  },
+  "share_failing_one_monthly_check": {
+   "encoder_offset_joint_1": 0.12583333333333335,
+   "encoder_offset_joint_2": 0.16200000000000003,
+   "encoder_offset_joint_3": 0.034166666666666665,
+   "encoder_offset_joint_4": 0.05208333333333333,
+   "encoder_offset_joint_5": 0.009583333333333334,
+   "encoder_offset_joint_6": 0.004583333333333333,
+   "thermal_expansion": 0.06858333333333333,
+   "link_length": 0.08033333333333335,
+   "stale_calibration": 0.12783333333333335
+  }
+ }
+}

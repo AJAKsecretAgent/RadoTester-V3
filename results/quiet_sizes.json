@@ -1,0 +1,70 @@
+{
+ "encoder_offset_joint_1": [
+  0.2,
+  0.30000000000000004
+ ],
+ "encoder_offset_joint_2": [
+  0.3,
+  0.44999999999999996
+ ],
+ "encoder_offset_joint_3": [
+  0.2,
+  0.30000000000000004
+ ],
+ "encoder_offset_joint_4": [
+  0.3,
+  0.44999999999999996
+ ],
+ "encoder_offset_joint_5": [
+  0.3,
+  0.44999999999999996
+ ],
+ "encoder_offset_joint_6": [
+  0.3,
+  0.44999999999999996
+ ],
+ "thermal_expansion": [
+  10.5,
+  15.75
+ ],
+ "link_length": [
+  0.3,
+  0.44999999999999996
+ ],
+ "tool_offset": [
+  0.5,
+  0.75
+ ],
+ "tool_tilt": [
+  0.6,
+  0.8999999999999999
+ ],
+ "stale_calibration": [
+  0.1,
+  0.15000000000000002
+ ],
+ "imager_shift_one": [
+  0.9,
+  1.35
+ ],
+ "imager_shift_both": [
+  0.45,
+  0.675
+ ],
+ "imager_tilt_one": [
+  0.5,
+  0.75
+ ],
+ "imager_tilt_both": [
+  0.2,
+  0.30000000000000004
+ ],
+ "registration_noise": [
+  0.9,
+  1.35
+ ],
+ "registration_bias": [
+  0.6,
+  0.8999999999999999
+ ]
+}

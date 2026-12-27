@@ -1,0 +1,642 @@
+[
+ {
+  "split": "random",
+  "range": [
+   0.05,
+   0.1
+  ],
+  "frame_moved": false,
+  "real_error": true,
+  "exact": 0.8586111111111111,
+  "false_alarms": 0.3933333333333333,
+  "recall": {
+   "no fault": 0.6066666666666667,
+   "encoder 1": 0.995,
+   "encoder 2": 0.99,
+   "encoder 3": 0.9683333333333334,
+   "encoder 4": 0.6766666666666666,
+   "encoder 5": 0.5233333333333333,
+   "link length": 0.9983333333333333
+  }
+ },
+ {
+  "split": "random",
+  "range": [
+   0.05,
+   0.1
+  ],
+  "frame_moved": false,
+  "real_error": false,
+  "exact": 0.8722222222222222,
+  "false_alarms": 0.3783333333333333,
+  "recall": {
+   "no fault": 0.6216666666666667,
+   "encoder 1": 0.995,
+   "encoder 2": 0.995,
+   "encoder 3": 0.985,
+   "encoder 4": 0.7083333333333334,
+   "encoder 5": 0.55,
+   "link length": 1.0
+  }
+ },
+ {
+  "split": "random",
+  "range": [
+   0.05,
+   0.1
+  ],
+  "frame_moved": true,
+  "real_error": true,
+  "exact": 0.38083333333333336,
+  "false_alarms": 0.8316666666666667,
+  "recall": {
+   "no fault": 0.16833333333333333,
+   "encoder 1": 0.0,
+   "encoder 2": 0.36333333333333334,
+   "encoder 3": 0.6166666666666667,
+   "encoder 4": 0.24333333333333335,
+   "encoder 5": 0.13,
+   "link length": 0.9316666666666666
+  }
+ },
+ {
+  "split": "random",
+  "range": [
+   0.05,
+   0.1
+  ],
+  "frame_moved": true,
+  "real_error": false,
+  "exact": 0.39611111111111114,
+  "false_alarms": 0.7266666666666667,
+  "recall": {
+   "no fault": 0.2733333333333333,
+   "encoder 1": 0.0,
+   "encoder 2": 0.375,
+   "encoder 3": 0.6933333333333334,
+   "encoder 4": 0.21333333333333335,
+   "encoder 5": 0.14166666666666666,
+   "link length": 0.9533333333333334
+  }
+ },
+ {
+  "split": "random",
+  "range": [
+   0.1,
+   0.2
+  ],
+  "frame_moved": false,
+  "real_error": true,
+  "exact": 0.9611111111111111,
+  "false_alarms": 0.17666666666666664,
+  "recall": {
+   "no fault": 0.8233333333333334,
+   "encoder 1": 1.0,
+   "encoder 2": 1.0,
+   "encoder 3": 1.0,
+   "encoder 4": 0.9233333333333333,
+   "encoder 5": 0.8433333333333334,
+   "link length": 1.0
+  }
+ },
+ {
+  "split": "random",
+  "range": [
+   0.1,
+   0.2
+  ],
+  "frame_moved": false,
+  "real_error": false,
+  "exact": 0.9697222222222223,
+  "false_alarms": 0.1316666666666667,
+  "recall": {
+   "no fault": 0.8683333333333333,
+   "encoder 1": 1.0,
+   "encoder 2": 1.0,
+   "encoder 3": 1.0,
+   "encoder 4": 0.9416666666666667,
+   "encoder 5": 0.8766666666666667,
+   "link length": 1.0
+  }
+ },
+ {
+  "split": "random",
+  "range": [
+   0.1,
+   0.2
+  ],
+  "frame_moved": true,
+  "real_error": true,
+  "exact": 0.4922222222222222,
+  "false_alarms": 0.7283333333333333,
+  "recall": {
+   "no fault": 0.27166666666666667,
+   "encoder 1": 0.0,
+   "encoder 2": 0.535,
+   "encoder 3": 0.875,
+   "encoder 4": 0.35833333333333334,
+   "encoder 5": 0.19,
+   "link length": 0.995
+  }
+ },
+ {
+  "split": "random",
+  "range": [
+   0.1,
+   0.2
+  ],
+  "frame_moved": true,
+  "real_error": false,
+  "exact": 0.5444444444444444,
+  "false_alarms": 0.5816666666666667,
+  "recall": {
+   "no fault": 0.41833333333333333,
+   "encoder 1": 0.0,
+   "encoder 2": 0.64,
+   "encoder 3": 0.92,
+   "encoder 4": 0.44,
+   "encoder 5": 0.27,
+   "link length": 0.9966666666666667
+  }
+ },
+ {
+  "split": "random",
+  "range": [
+   0.2,
+   0.5
+  ],
+  "frame_moved": false,
+  "real_error": true,
+  "exact": 0.9983333333333333,
+  "false_alarms": 0.010000000000000009,
+  "recall": {
+   "no fault": 0.99,
+   "encoder 1": 1.0,
+   "encoder 2": 1.0,
+   "encoder 3": 1.0,
+   "encoder 4": 0.9983333333333333,
+   "encoder 5": 0.9916666666666667,
+   "link length": 1.0
+  }
+ },
+ {
+  "split": "random",
+  "range": [
+   0.2,
+   0.5
+  ],
+  "frame_moved": false,
+  "real_error": false,
+  "exact": 0.9986111111111111,
+  "false_alarms": 0.00666666666666671,
+  "recall": {
+   "no fault": 0.9933333333333333,
+   "encoder 1": 1.0,
+   "encoder 2": 1.0,
+   "encoder 3": 1.0,
+   "encoder 4": 1.0,
+   "encoder 5": 0.9916666666666667,
+   "link length": 1.0
+  }
+ },
+ {
+  "split": "random",
+  "range": [
+   0.2,
+   0.5
+  ],
+  "frame_moved": true,
+  "real_error": true,
+  "exact": 0.6911111111111111,
+  "false_alarms": 0.5083333333333333,
+  "recall": {
+   "no fault": 0.49166666666666664,
+   "encoder 1": 0.0,
+   "encoder 2": 0.9083333333333333,
+   "encoder 3": 0.995,
+   "encoder 4": 0.7566666666666667,
+   "encoder 5": 0.4866666666666667,
+   "link length": 1.0
+  }
+ },
+ {
+  "split": "random",
+  "range": [
+   0.2,
+   0.5
+  ],
+  "frame_moved": true,
+  "real_error": false,
+  "exact": 0.6988888888888889,
+  "false_alarms": 0.3466666666666667,
+  "recall": {
+   "no fault": 0.6533333333333333,
+   "encoder 1": 0.0,
+   "encoder 2": 0.9333333333333333,
+   "encoder 3": 0.9966666666666667,
+   "encoder 4": 0.7916666666666666,
+   "encoder 5": 0.4716666666666667,
+   "link length": 1.0
+  }
+ },
+ {
+  "split": "random",
+  "range": [
+   0.5,
+   2.0
+  ],
+  "frame_moved": false,
+  "real_error": true,
+  "exact": 1.0,
+  "false_alarms": 0.0,
+  "recall": {
+   "no fault": 1.0,
+   "encoder 1": 1.0,
+   "encoder 2": 1.0,
+   "encoder 3": 1.0,
+   "encoder 4": 1.0,
+   "encoder 5": 1.0,
+   "link length": 1.0
+  }
+ },
+ {
+  "split": "random",
+  "range": [
+   0.5,
+   2.0
+  ],
+  "frame_moved": false,
+  "real_error": false,
+  "exact": 1.0,
+  "false_alarms": 0.0,
+  "recall": {
+   "no fault": 1.0,
+   "encoder 1": 1.0,
+   "encoder 2": 1.0,
+   "encoder 3": 1.0,
+   "encoder 4": 1.0,
+   "encoder 5": 1.0,
+   "link length": 1.0
+  }
+ },
+ {
+  "split": "random",
+  "range": [
+   0.5,
+   2.0
+  ],
+  "frame_moved": true,
+  "real_error": true,
+  "exact": 0.8158333333333333,
+  "false_alarms": 0.11833333333333329,
+  "recall": {
+   "no fault": 0.8816666666666667,
+   "encoder 1": 0.0,
+   "encoder 2": 1.0,
+   "encoder 3": 1.0,
+   "encoder 4": 0.9933333333333333,
+   "encoder 5": 0.9016666666666666,
+   "link length": 1.0
+  }
+ },
+ {
+  "split": "random",
+  "range": [
+   0.5,
+   2.0
+  ],
+  "frame_moved": true,
+  "real_error": false,
+  "exact": 0.8166666666666667,
+  "false_alarms": 0.05833333333333335,
+  "recall": {
+   "no fault": 0.9416666666666667,
+   "encoder 1": 0.0,
+   "encoder 2": 1.0,
+   "encoder 3": 1.0,
+   "encoder 4": 0.9966666666666667,
+   "encoder 5": 0.9033333333333333,
+   "link length": 1.0
+  }
+ },
+ {
+  "split": "measured order",
+  "range": [
+   0.05,
+   0.1
+  ],
+  "frame_moved": false,
+  "real_error": true,
+  "exact": 0.4027777777777778,
+  "false_alarms": 1.0,
+  "recall": {
+   "no fault": 0.0,
+   "encoder 1": 0.9666666666666667,
+   "encoder 2": 0.05,
+   "encoder 3": 0.5166666666666667,
+   "encoder 4": 0.11666666666666667,
+   "encoder 5": 0.03333333333333333,
+   "link length": 0.7333333333333333
+  }
+ },
+ {
+  "split": "measured order",
+  "range": [
+   0.05,
+   0.1
+  ],
+  "frame_moved": false,
+  "real_error": false,
+  "exact": 0.8777777777777778,
+  "false_alarms": 0.31666666666666665,
+  "recall": {
+   "no fault": 0.6833333333333333,
+   "encoder 1": 0.9666666666666667,
+   "encoder 2": 1.0,
+   "encoder 3": 1.0,
+   "encoder 4": 0.6166666666666667,
+   "encoder 5": 0.6833333333333333,
+   "link length": 1.0
+  }
+ },
+ {
+  "split": "measured order",
+  "range": [
+   0.05,
+   0.1
+  ],
+  "frame_moved": true,
+  "real_error": true,
+  "exact": 0.2916666666666667,
+  "false_alarms": 0.9833333333333333,
+  "recall": {
+   "no fault": 0.016666666666666666,
+   "encoder 1": 0.0,
+   "encoder 2": 0.6166666666666667,
+   "encoder 3": 0.36666666666666664,
+   "encoder 4": 0.016666666666666666,
+   "encoder 5": 0.0,
+   "link length": 0.75
+  }
+ },
+ {
+  "split": "measured order",
+  "range": [
+   0.05,
+   0.1
+  ],
+  "frame_moved": true,
+  "real_error": false,
+  "exact": 0.4166666666666667,
+  "false_alarms": 0.7166666666666667,
+  "recall": {
+   "no fault": 0.2833333333333333,
+   "encoder 1": 0.0,
+   "encoder 2": 0.48333333333333334,
+   "encoder 3": 0.7,
+   "encoder 4": 0.18333333333333332,
+   "encoder 5": 0.16666666666666666,
+   "link length": 0.9666666666666667
+  }
+ },
+ {
+  "split": "measured order",
+  "range": [
+   0.1,
+   0.2
+  ],
+  "frame_moved": false,
+  "real_error": true,
+  "exact": 0.7805555555555556,
+  "false_alarms": 0.9333333333333333,
+  "recall": {
+   "no fault": 0.06666666666666667,
+   "encoder 1": 1.0,
+   "encoder 2": 0.8666666666666667,
+   "encoder 3": 0.8333333333333334,
+   "encoder 4": 0.31666666666666665,
+   "encoder 5": 0.6666666666666666,
+   "link length": 1.0
+  }
+ },
+ {
+  "split": "measured order",
+  "range": [
+   0.1,
+   0.2
+  ],
+  "frame_moved": false,
+  "real_error": false,
+  "exact": 0.9694444444444444,
+  "false_alarms": 0.08333333333333337,
+  "recall": {
+   "no fault": 0.9166666666666666,
+   "encoder 1": 1.0,
+   "encoder 2": 1.0,
+   "encoder 3": 1.0,
+   "encoder 4": 0.9333333333333333,
+   "encoder 5": 0.8833333333333333,
+   "link length": 1.0
+  }
+ },
+ {
+  "split": "measured order",
+  "range": [
+   0.1,
+   0.2
+  ],
+  "frame_moved": true,
+  "real_error": true,
+  "exact": 0.35833333333333334,
+  "false_alarms": 1.0,
+  "recall": {
+   "no fault": 0.0,
+   "encoder 1": 0.0,
+   "encoder 2": 0.5166666666666667,
+   "encoder 3": 0.6,
+   "encoder 4": 0.05,
+   "encoder 5": 0.0,
+   "link length": 0.9833333333333333
+  }
+ },
+ {
+  "split": "measured order",
+  "range": [
+   0.1,
+   0.2
+  ],
+  "frame_moved": true,
+  "real_error": false,
+  "exact": 0.5388888888888889,
+  "false_alarms": 0.6,
+  "recall": {
+   "no fault": 0.4,
+   "encoder 1": 0.0,
+   "encoder 2": 0.7166666666666667,
+   "encoder 3": 0.9333333333333333,
+   "encoder 4": 0.4,
+   "encoder 5": 0.2,
+   "link length": 0.9833333333333333
+  }
+ },
+ {
+  "split": "measured order",
+  "range": [
+   0.2,
+   0.5
+  ],
+  "frame_moved": false,
+  "real_error": true,
+  "exact": 0.9972222222222222,
+  "false_alarms": 0.33333333333333337,
+  "recall": {
+   "no fault": 0.6666666666666666,
+   "encoder 1": 1.0,
+   "encoder 2": 1.0,
+   "encoder 3": 1.0,
+   "encoder 4": 0.9833333333333333,
+   "encoder 5": 1.0,
+   "link length": 1.0
+  }
+ },
+ {
+  "split": "measured order",
+  "range": [
+   0.2,
+   0.5
+  ],
+  "frame_moved": false,
+  "real_error": false,
+  "exact": 1.0,
+  "false_alarms": 0.0,
+  "recall": {
+   "no fault": 1.0,
+   "encoder 1": 1.0,
+   "encoder 2": 1.0,
+   "encoder 3": 1.0,
+   "encoder 4": 1.0,
+   "encoder 5": 1.0,
+   "link length": 1.0
+  }
+ },
+ {
+  "split": "measured order",
+  "range": [
+   0.2,
+   0.5
+  ],
+  "frame_moved": true,
+  "real_error": true,
+  "exact": 0.5722222222222222,
+  "false_alarms": 0.9666666666666667,
+  "recall": {
+   "no fault": 0.03333333333333333,
+   "encoder 1": 0.0,
+   "encoder 2": 0.6833333333333333,
+   "encoder 3": 0.9833333333333333,
+   "encoder 4": 0.55,
+   "encoder 5": 0.21666666666666667,
+   "link length": 1.0
+  }
+ },
+ {
+  "split": "measured order",
+  "range": [
+   0.2,
+   0.5
+  ],
+  "frame_moved": true,
+  "real_error": false,
+  "exact": 0.6972222222222222,
+  "false_alarms": 0.3666666666666667,
+  "recall": {
+   "no fault": 0.6333333333333333,
+   "encoder 1": 0.0,
+   "encoder 2": 0.9833333333333333,
+   "encoder 3": 1.0,
+   "encoder 4": 0.8333333333333334,
+   "encoder 5": 0.36666666666666664,
+   "link length": 1.0
+  }
+ },
+ {
+  "split": "measured order",
+  "range": [
+   0.5,
+   2.0
+  ],
+  "frame_moved": false,
+  "real_error": true,
+  "exact": 1.0,
+  "false_alarms": 0.0,
+  "recall": {
+   "no fault": 1.0,
+   "encoder 1": 1.0,
+   "encoder 2": 1.0,
+   "encoder 3": 1.0,
+   "encoder 4": 1.0,
+   "encoder 5": 1.0,
+   "link length": 1.0
+  }
+ },
+ {
+  "split": "measured order",
+  "range": [
+   0.5,
+   2.0
+  ],
+  "frame_moved": false,
+  "real_error": false,
+  "exact": 1.0,
+  "false_alarms": 0.0,
+  "recall": {
+   "no fault": 1.0,
+   "encoder 1": 1.0,
+   "encoder 2": 1.0,
+   "encoder 3": 1.0,
+   "encoder 4": 1.0,
+   "encoder 5": 1.0,
+   "link length": 1.0
+  }
+ },
+ {
+  "split": "measured order",
+  "range": [
+   0.5,
+   2.0
+  ],
+  "frame_moved": true,
+  "real_error": true,
+  "exact": 0.775,
+  "false_alarms": 0.4666666666666667,
+  "recall": {
+   "no fault": 0.5333333333333333,
+   "encoder 1": 0.0,
+   "encoder 2": 0.9666666666666667,
+   "encoder 3": 1.0,
+   "encoder 4": 0.95,
+   "encoder 5": 0.7333333333333333,
+   "link length": 1.0
+  }
+ },
+ {
+  "split": "measured order",
+  "range": [
+   0.5,
+   2.0
+  ],
+  "frame_moved": true,
+  "real_error": false,
+  "exact": 0.8083333333333333,
+  "false_alarms": 0.050000000000000044,
+  "recall": {
+   "no fault": 0.95,
+   "encoder 1": 0.0,
+   "encoder 2": 1.0,
+   "encoder 3": 1.0,
+   "encoder 4": 1.0,
+   "encoder 5": 0.85,
+   "link length": 1.0
+  }
+ }
+]
