@@ -55,6 +55,11 @@ def whitened(diagnoser: PhysicsDiagnoser, columns: FloatArray) -> FloatArray:
     return white
 
 
+def _singular_values(matrix: FloatArray) -> FloatArray:
+    """Return the singular values of ``matrix``, largest first."""
+    return np.asarray(np.linalg.svd(matrix, compute_uv=False), dtype=np.float64)
+
+
 def _rank(values: FloatArray) -> int:
     """Return how many of the singular ``values`` are above the tolerance."""
     if values.size == 0:
@@ -65,10 +70,9 @@ def _rank(values: FloatArray) -> int:
 def observability(diagnoser: PhysicsDiagnoser) -> Observability:
     """Return the rank of the survey and of each block of parameters."""
     white = whitened(diagnoser, diagnoser.jacobian)
-    values = np.linalg.svd(white, compute_uv=False)
+    values = _singular_values(white)
     blocks = {
-        name: _rank(np.linalg.svd(white[:, block_slice(name)], compute_uv=False))
-        for name, _ in BLOCKS
+        name: _rank(_singular_values(white[:, block_slice(name)])) for name, _ in BLOCKS
     }
     return Observability(_rank(values), white.shape[1], values, blocks)
 

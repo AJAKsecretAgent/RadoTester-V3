@@ -24,6 +24,7 @@ Every script reads `configs/` and writes to `results/`. Run them from the reposi
 | The extended survey | `scripts/run_design_study.py` | `design.json` | about 2 h (four fits of boosted trees) |
 | Thresholds, intervals and leave-one-out tables | `scripts/make_coverage_tables.py` | `coverage_tables.json`, `docs/coverage_tables.md` | seconds |
 | Daily and end-to-end checks repeated | `scripts/run_repeated_checks.py` | `repeated_checks.json` | 20 min |
+| Daily limit swept, with set-up error and drift | `scripts/run_daily_limit_stress.py` | `daily_limit_stress.json` | 3 min |
 | Diagnosis tables, accuracy cap and rank | `scripts/run_diagnosis_details.py` | `diagnosis_details.json`, `docs/diagnosis_tables.md` | 13 min |
 | Diagnosis on real robot arm data | `scripts/run_ur5_validation.py`, `scripts/run_ur5_limits.py` | `ur5_validation.json`, `ur5_limits.json` | needs the UR5 data set |
 | Was the network well trained | `scripts/check_network_training.py` | `network_training.json` | minutes |
@@ -52,6 +53,7 @@ The times were measured while several studies ran together, so they are rough.
 | End-to-end limit of 0.75 mm | 10 of 300 sound machines fail |
 | Action levels: daily 0.5 mm, laser 0.5 mm, path 0.4 mm per node and 0.3 mm RMS | 11 faults detected at smaller sizes, 5 through the daily limit and 6 through the path limits; 2 of 300 sound machines fail (laser) |
 | Daily action level of 0.5 mm alone, checks repeated | 7 of the 9 faults that wait for the annual test are found after 0.5 to 7 days on average; 89 false alarms in 200,000 daily checks of sound machines, 0.16 per machine-year (0.03 to 0.40) |
+| Daily limit with a set-up error of 0.1 mm and a drift of 0.1 mm a year per axis | 0.5 mm gives 24.9 false alarms per machine-year with a baseline of one run and 3.2 with a baseline of ten; 0.6 mm with a baseline of ten gives 0.35 (0.31 to 0.39) and finds 7 of the 9 faults after 0.7 to 4.6 days on average. With both errors doubled, even 0.95 mm gives 1.5 or more |
 | Rank of the node survey | 30 of 44 parameters; 36 with the extended survey |
 | Fault pairs with identical marks on the node survey | tool offset and tool tilt; shift of both imagers and registration bias |
 | Exact fault named, 9000 held-out surveys | model-based 88.2 %, network 83.4 %, boosted trees 82.7 % |
@@ -67,6 +69,7 @@ The network score of 83.4 % is from a refit in `scripts/run_diagnosis_studies.py
 
 - Every size in the error budget, the fault ranges and the survey noise is an assumption. The end-to-end result of the sound machine was fitted to one publication (Pantelis et al. 2018, read from its abstract).
 - The model-based diagnoser is the weakest of the three at naming both of two simultaneous faults, and it fails if it is given the wrong noise and not allowed to estimate it.
+- The size and the straight-line form of the drift in the daily limit sweep are assumptions; no published value was found. The set-up error is close to the scatter of published daily film checks.
 - The extended readings have not been shown to be practical in a treatment room.
 - One target size (15 mm radius) and one plan were simulated; small targets were not.
 - No medical physicist has reviewed the model, and no real QA record has been compared with it.

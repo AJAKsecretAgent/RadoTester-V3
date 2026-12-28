@@ -610,7 +610,7 @@ def log_evidence(diagnoser: PhysicsDiagnoser, features_mm: FloatArray) -> FloatA
     n_classes).
     """
     size = features_mm.shape[1]
-    factor = np.linalg.cholesky(diagnoser.covariance)
+    factor = np.asarray(np.linalg.cholesky(diagnoser.covariance), dtype=np.float64)
     log_determinant = 2.0 * float(np.sum(np.log(np.diag(factor))))
     white = solve_triangular(factor, features_mm.T, lower=True).T
     base = np.sum(white**2, axis=1)

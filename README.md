@@ -17,7 +17,7 @@ RadoTester is an open-source Python simulator of a generic robotic radiosurgery 
 | Does a sound machine pass? | Yes: 0 of 300 machines fail a test in one pass |
 | Which faults are detected? | All 17, within the ranges studied |
 | What waits longest? | Nine faults wait for the annual test: 89 to 171 days on average at their smallest detectable size |
-| What does a tighter daily limit gain? | 0.5 mm in place of 0.95 mm finds seven of the nine after 0.5 to 7 days on average, at 0.16 false alarms per machine-year (95 % interval 0.03 to 0.40) |
+| What does a tighter daily limit gain? | A limit of 0.6 mm in place of 0.95 mm finds seven of the nine after 1 to 5 days on average, at 0.35 false alarms a year, with set-up error and drift added and a ten-run baseline. At 0.5 mm there are 3.2 false alarms a year |
 | Can the fault be named? | Model-based diagnoser, no training data: 88.2 % of 9,000 surveys, 96.5 % with extra readings (neural network 83.4 %, boosted trees 82.7 % on the standard survey) |
 
 [docs/studies.md](docs/studies.md) lists every result with the script that makes it.
